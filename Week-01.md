@@ -3,6 +3,7 @@
 * What is the web?
 * Intro to GitHub + text editors
   * In Class Exercise: Github - class repo + wiki, and Creating Yr Local Workspace
+* [Today's Slides](https://github.com/rebleo/infoWeb2020/blob/master/week01/week01.pdf)
 
 #### [Week 01 Resources](https://github.com/rebleo/infoWeb2020/blob/master/week01/week01.md)
 
