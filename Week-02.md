@@ -14,11 +14,11 @@
 * [ep. 4](https://www.youtube.com/watch?v=5jTUebm73IY)
 
 ##### Class 03 - Thursday September 3
+* Discuss Berger reading
 * HTML
 * Publishing - Github Pages or Storm
 
 ###### Assignment for Thursday:
-0. Discuss Berger reading
 1. In a word processing software your comfortable with - write a response to the “text.” Do not simply summarize what you saw, instead tell us your thoughts. Did a moment jump out at or resonate with you? Did you disagree with something? Did it make you think of something you hadn’t thought previously? Be prepared to talk about your ideas with your class mates next week. 
 3. Using the sample HTML - create a webpage to contain yr written response.
 4. Inside the < body > tags - cut + paste your reflections from step 2. Use paragraph tags to separate your written paragraphs. Take a screenshot of your raw HTML in the text editor + a shot of your HTML in the browser.
