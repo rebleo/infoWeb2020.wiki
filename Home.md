@@ -5,3 +5,4 @@ Welcome to the infoWeb2020 wiki!
 * Jazmin 🌚
 * Afrin 💫
 * Kelvin ✨
+* Gil 🥴
