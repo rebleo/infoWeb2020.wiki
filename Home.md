@@ -10,3 +10,4 @@ Welcome to the infoWeb2020 wiki!
 * Muneeb 🤷🏽‍♂️
 * Gil 🥴
 * Abigail Meyer 🤠
+* Sofia 🦖
