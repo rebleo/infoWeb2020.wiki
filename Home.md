@@ -12,3 +12,4 @@ Welcome to the infoWeb2020 wiki!
 * Abigail Meyer 🤠
 * Sofia 🦖
 * David 𒐫
+* Anita🍪
