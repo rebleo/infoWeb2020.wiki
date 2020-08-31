@@ -9,9 +9,9 @@
 ###### Assignment for Thursday:
 1. Reading: (Watch) John Berger -  _Ways of Seeing_ episodes 1, 2, 3, 4 (approx 1 hour 45 minutes) - 1972 and take notes including screen shots of your favorite moments. Come to class prepared to discuss the reading with the class.
 * [episode 1](https://www.youtube.com/watch?v=0pDE4VX_9Kk)
-* [ep. 2](https://www.youtube.com/watch?v=m1GI8mNU5Sg )
-* [ep. 3](https://www.youtube.com/watch?v=Z7wi8jd7aC4)
-* [ep. 4](https://www.youtube.com/watch?v=5jTUebm73IY)
+* [episode 2](https://www.youtube.com/watch?v=m1GI8mNU5Sg )
+* [episode 3](https://www.youtube.com/watch?v=Z7wi8jd7aC4)
+* [episode 4](https://www.youtube.com/watch?v=5jTUebm73IY)
 
 ##### Class 03 - Thursday September 3
 * Discuss Berger reading
