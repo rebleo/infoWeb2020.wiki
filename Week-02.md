@@ -14,8 +14,8 @@
 * [episode 4](https://www.youtube.com/watch?v=5jTUebm73IY)
 
 ##### Class 03 - Thursday September 3
+* Demo: Authoring HTML
 * Discuss Berger reading
-* Authoring HTML
 * Publishing? - Github Pages or Storm
 
 ###### Assignment for Monday:
