@@ -6,3 +6,4 @@ Welcome to the infoWeb2020 wiki!
 * Afrin 💫
 * Kelvin ✨
 * Kathy 🦋
+* Anuska 👑
