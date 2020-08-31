@@ -3,6 +3,8 @@
   * Command line exercise
 * Intro to HTML
 ###### [Week 2 Resources - week2.md](https://github.com/rebleo/infoWeb2020/blob/master/week02/week02.md)
+###### [Week 2 Lecture notes](https://github.com/rebleo/infoWeb2020/blob/master/week02/week02.pdf)
+
 ###### Assignment for Thursday:
 1. Reading: (Watch) John Berger -  _Ways of Seeing_ episodes 1, 2, 3, 4 (approx 1 hour 45 minutes) - 1972 and take notes including screen shots of your favorite moments. Come to class prepared to discuss the reading with the class.
 * [episode 1](https://www.youtube.com/watch?v=0pDE4VX_9Kk)
