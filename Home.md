@@ -8,3 +8,4 @@ Welcome to the infoWeb2020 wiki!
 * Kathy 🦋
 * Anuska 👑
 * Muneeb 🤷🏽‍♂️
+* Gil 🥴
