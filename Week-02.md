@@ -15,7 +15,7 @@
 
 ##### Class 03 - Thursday September 3
 * Discuss Berger reading
-* HTML
+* Authoring HTML
 * Publishing? - Github Pages or Storm
 
 ###### Assignment for Monday:
