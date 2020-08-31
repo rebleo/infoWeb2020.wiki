@@ -18,3 +18,4 @@ Welcome to the infoWeb2020 wiki!
 * Jacob 🐸
 * Amanda🐒
 * Tyra 🎀
+* Michael 👍 
