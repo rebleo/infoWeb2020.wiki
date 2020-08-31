@@ -13,3 +13,4 @@ Welcome to the infoWeb2020 wiki!
 * Sofia 🦖
 * David 𒐫
 * Anita🍪
+* Wynne 🗡️ 
