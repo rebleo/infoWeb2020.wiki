@@ -9,3 +9,4 @@ Welcome to the infoWeb2020 wiki!
 * Anuska 👑
 * Muneeb 🤷🏽‍♂️
 * Gil 🥴
+* Abigail Meyer 🤠
