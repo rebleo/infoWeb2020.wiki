@@ -3,3 +3,4 @@ Welcome to the infoWeb2020 wiki!
 * 💬 Rebecca's example - [here is a a link to my assignment](http://www.google.com)
 * Rumana 🐼
 * Jazmin 🌚
+* Afrin 💫
