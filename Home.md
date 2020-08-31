@@ -15,3 +15,4 @@ Welcome to the infoWeb2020 wiki!
 * Anita🍪
 * Wynne 🗡️ 
 * Will ∰
+* Jacob 🐸
