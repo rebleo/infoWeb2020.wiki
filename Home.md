@@ -16,3 +16,4 @@ Welcome to the infoWeb2020 wiki!
 * Wynne 🗡️ 
 * Will ∰
 * Jacob 🐸
+* Amanda🐒
