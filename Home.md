@@ -17,3 +17,4 @@ Welcome to the infoWeb2020 wiki!
 * Will ∰
 * Jacob 🐸
 * Amanda🐒
+* Tyra 🎀
