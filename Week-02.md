@@ -4,7 +4,11 @@
 * Intro to HTML
 
 ###### Assignment for Thursday:
-1. Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972 (30 min)
+1. Reading: (Watch) John Berger -  _Ways of Seeing_ episodes 1, 2, 3, 4 (approx 1 hour 45 minutes) - 1972 and take notes including screen shots of your favorite moments
+* [episode 1](https://www.youtube.com/watch?v=0pDE4VX_9Kk)
+* [ep. 2](https://www.youtube.com/watch?v=m1GI8mNU5Sg )
+* [ep. 3](https://www.youtube.com/watch?v=Z7wi8jd7aC4)
+* [ep. 4](https://www.youtube.com/watch?v=5jTUebm73IY)
 2. In a word processing software your comfortable with - write a response to the “text.” Do not simply summarize what you saw, instead tell us your thoughts. Did a moment jump out at or resonate with you? Did you disagree with something? Did it make you think of something you hadn’t thought previously? Be prepared to talk about your ideas with your class mates next week. 
 3. Using the sample HTML - create a webpage to contain yr written response.
 4. Inside the < body > tags - cut + paste your reflections from step 2. Use paragraph tags to separate your written paragraphs. Take a screenshot of your raw HTML in the text editor + a shot of your HTML in the browser.
