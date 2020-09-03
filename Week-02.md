@@ -16,8 +16,7 @@
 ##### Class 03 - Thursday September 3
 * Demo: Authoring HTML
 * Prototyping the Web - Running a local server
-* Discuss Berger reading
-* Publishing? - Github Pages or Storm
+* In groups - discuss Berger reading and collaborate on a website to present your conversation to the rest of the class
 
 ###### Assignment for Thursday (monday is labor day):
 1. In a word processing software your comfortable with - write a response to the “text.” Do not simply summarize what you saw, instead tell us your thoughts. Did a moment jump out at or resonate with you? Did you disagree with something? Did it make you think of something you hadn’t thought previously? (You can also make a more creative/poetic approach if you like!) Be prepared to talk about your first web pages in class next week. 
