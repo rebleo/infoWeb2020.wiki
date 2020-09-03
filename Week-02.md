@@ -15,6 +15,7 @@
 
 ##### Class 03 - Thursday September 3
 * Demo: Authoring HTML
+* Prototyping the Web - Running a local server
 * Discuss Berger reading
 * Publishing? - Github Pages or Storm
 
