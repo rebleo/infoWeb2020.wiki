@@ -3,6 +3,7 @@
 ###### Week 3 Resources
 
 #### Class 04 - Thursday September 10
+* Relative URLs, Semantic HMTL, media methods
 * Installing Git 
 
 ###### Assignment for Monday:
