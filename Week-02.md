@@ -14,6 +14,7 @@
 * [episode 4](https://www.youtube.com/watch?v=5jTUebm73IY)
 
 ##### Class 03 - Thursday September 3
+* Review class repo and command line
 * Demo: Authoring HTML w/ a text editor and local HTTP server
 * In groups - discuss Berger reading and collaborate on a website to present your conversation to the rest of the class
 * Discuss group work!
