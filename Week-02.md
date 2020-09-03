@@ -21,7 +21,7 @@
 ###### Assignment for Thursday (monday is labor day):
 1. In a word processing software your comfortable with - write a response to the “text.” Do not simply summarize what you saw, instead tell us your thoughts. Did a moment jump out at or resonate with you? Did you disagree with something? Did it make you think of something you hadn’t thought previously? (You can also make a more creative/poetic approach if you like!) Be prepared to talk about your first web pages in class next week. 
 3. Using a local server and text editor - use the sample HTML - create a webpage to contain yr response to the reading.
-4. Inside the < body > tags - cut + paste your reflections from step 2. Use paragraph tags to separate your written paragraphs. You must [research](https://github.com/rebleo/infoWeb2020/blob/master/week02/week02.md)and use FOUR more HTML tags besides < p > and < body >. This is what I meant in step one by "a more creative approach." Play with the form!
+4. Inside the < body > tags - cut + paste your reflections from step 2. Use paragraph tags to separate your written paragraphs. You must [research](https://github.com/rebleo/infoWeb2020/blob/master/week02/week02.md)and use FOUR more semantic HTML tags besides < p > and < body >. This is what I meant in step one by "a more creative approach." Play with the form!
 5. Take a screenshot of your raw HTML in the text editor + a shot of your page in the browser. If you know a bit of CSS - feel free to add some styling. I want to get a sense of where everyone is technically. 
 6. Upload your screenshots to literally anywhere on the web. Make sure to open your image in a new tab. Link to the resulting url, in order to post the image of your code + webpage by your name below before 3:00 pm on Thursday.
 
