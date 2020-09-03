@@ -24,7 +24,7 @@
 4. Inside the < body > tags - cut + paste your reflections from step 2. Use paragraph tags to separate your written paragraphs. You must [research](https://github.com/rebleo/infoWeb2020/blob/master/week02/week02.md)and use FOUR more HTML tags besides < p > and < body >. This is what I meant in step one by "a more creative approach." Play with the form!
 5. Take a screenshot of your raw HTML in the text editor + a shot of your page in the browser. If you know a bit of CSS - feel free to add some styling. I want to get a sense of where everyone is technically. 
 6. Upload your screenshots to literally anywhere on the web. Make sure to open your image in a new tab. Link to the resulting url, in order to post the image of your code + webpage by your name below before 3:00 pm on Thursday.
-7. Optional Reading: [Understanding Comics](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud, 1993
+7. Optional Reading: [Understanding Comics](https://docs.google.com/file/d/0B0vtKqkt0q-bNTk1MzlhMmYtMmMyNS00Yzc3LTgzMDEtMjEzNDI3ZmZjMzAx/edit) - Scott McCloud, 1993
 
 
 ###### Student Work:
