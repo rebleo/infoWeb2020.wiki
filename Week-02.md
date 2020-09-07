@@ -30,4 +30,3 @@
 
 ###### Student Work:
 * Rebecca - [code](https://twitter.com/rebeccaleopold/status/1301640249488093190/photo/1) and the [site](https://twitter.com/rebeccaleopold/status/1301640249488093190/photo/2)
-* Kathy - [code](https://prnt.sc/ucb4wk) , the [site](https://prnt.sc/ucb0dk) , and a [gif](https://media.giphy.com/media/fW00NFM0GvxuwUW3xB/source.gif) showing the interactive aspects
