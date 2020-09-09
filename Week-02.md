@@ -35,3 +35,4 @@
 * Will [code](https://i.imgur.com/VP4Njl5.png) and [site](https://i.imgur.com/CI4picQ.png). Sorry for the poor resolution- I had to zoom way out to fit everything in a screenshot.
 * Afrin: [code](https://imgur.com/gallery/bU6xCLD) and the [site](https://imgur.com/gallery/vz8EogD). The two pictures on top, near the header, are gifs. 
 * Kelvin: [code](https://kpfb2350.weebly.com/code-due-910.html) and [site](https://kpfb2350.weebly.com/site-due-910.html)
+* Anuska : [code img 1](https://ibb.co/x5MbDd4) , [code img 2] (https://ibb.co/jk7CsKD) & [code](https://ibb.co/y0qqpYq) 
