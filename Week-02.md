@@ -36,4 +36,4 @@
 * Afrin: [code](https://imgur.com/gallery/bU6xCLD) and the [site](https://imgur.com/gallery/vz8EogD). The two pictures on top, near the header, are gifs. 
 * Kelvin: [code](https://kpfb2350.weebly.com/code-due-910.html) and [site](https://kpfb2350.weebly.com/site-due-910.html)
 * Anuska : [code](https://ibb.co/x5MbDd4), [site](https://ibb.co/jk7CsKD) & [site pt 2](https://ibb.co/y0qqpYq) 
-* Rumana - [code] and the [site]
+* Rumana - [code](https://twitter.com/PandaRumana/status/1303816800711462917) and the [site](https://twitter.com/PandaRumana/status/1303816964050161669)
