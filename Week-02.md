@@ -31,4 +31,4 @@
 ###### Student Work:
 * Rebecca - [code](https://twitter.com/rebeccaleopold/status/1301640249488093190/photo/1) and the [site](https://twitter.com/rebeccaleopold/status/1301640249488093190/photo/2)
 * Kathy - [code](https://prnt.sc/ud8twf), the [site](https://prnt.sc/ud8u7g), and a [clip](https://imgur.com/a/Sv1RIiS) showing the interactive aspects
-* Abigail - [code](https://twitter.com/abby72238406/status/1303530216887930881?s=20), and the [site](file:///Users/abigailmeyer/Desktop/CODE/jbw.com)
+* Abigail - [code](https://twitter.com/abby72238406/status/1303530216887930881?s=20) and the [site](file:///Users/abigailmeyer/Desktop/CODE/jbw.html)
