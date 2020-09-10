@@ -45,4 +45,4 @@
 * Anita - [code](https://twitter.com/AnitaDazzo/status/1304093711895273472/photo/1) and [site](https://twitter.com/AnitaDazzo/status/1304093771068567552/photo/1)
 * David - [code](https://storm.cis.fordham.edu/~dbono/infoandweb/hw1/code.png) and [site](https://storm.cis.fordham.edu/~dbono/infoandweb/hw1/site.png) and [live site](https://storm.cis.fordham.edu/~dbono/infoandweb/hw1/hw1.html) (I was already putting screenshots on storm so I figured I'd put this here too)
 * Jacob - [Site and Code](https://imgur.com/a/aikZdoK)
-* Jazmin - [site] (https://imgur.com/a/S6osPD2) [code] (https://imgur.com/a/sP68PIo)
+* Jazmin -  [site](https://imgur.com/a/S6osPD2) [code](https://imgur.com/a/sP68PIo)
