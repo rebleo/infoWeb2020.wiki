@@ -20,3 +20,4 @@ Welcome to the infoWeb2020 wiki!
 * Amanda🐒
 * Tyra 🎀
 * Michael 👍 
+* Peta
