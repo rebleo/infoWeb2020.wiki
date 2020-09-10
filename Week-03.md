@@ -6,7 +6,7 @@
 * Relative URLs, Semantic HTML, media methods
 * Git Worksop
   1. [Install Git](https://git-scm.com/downloads)
-  2. [Generate SSH key]
+  2. [Generate SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
   3. [Set up Github Pages](https://pages.github.com/)
 * [Slide notes](https://github.com/rebleo/infoWeb2020/blob/master/week03/week03.pdf)
 
