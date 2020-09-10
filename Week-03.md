@@ -5,6 +5,8 @@
 * Discuss Ways of Seeing response sites
 * Relative URLs, Semantic HMTL, media methods
 * Installing Git 
+  * [Step by step](https://github.com/rebleo/infoWeb2020/blob/master/week03/week03.md)
+  * [Slide notes](https://github.com/rebleo/infoWeb2020/blob/master/week03/week03.pdf)
 
 ###### Week 3 Resources
 ###### Assignment for Monday:
