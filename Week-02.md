@@ -46,4 +46,4 @@
 * David - [code](https://storm.cis.fordham.edu/~dbono/infoandweb/hw1/code.png) and [site](https://storm.cis.fordham.edu/~dbono/infoandweb/hw1/site.png) and [live site](https://storm.cis.fordham.edu/~dbono/infoandweb/hw1/hw1.html) (I was already putting screenshots on storm so I figured I'd put this here too)
 * Jacob - [Site and Code](https://imgur.com/a/aikZdoK)
 * Jazmin -  [site](https://imgur.com/a/S6osPD2) [code](https://imgur.com/a/sP68PIo)
-* Andrew's [code1](https://twitter.com/AndrewGannon98/status/1304144860933484545/photo/1) [code2](https://twitter.com/AndrewGannon98/status/1304144914897350658/photo/1) and [site](https://twitter.com/AndrewGannon98/status/1304143860378017792/photo/1) 🇸🇪
+* Andrew's [code](https://twitter.com/AndrewGannon98/status/1304144860933484545/photo/1) and [site](https://twitter.com/AndrewGannon98/status/1304143860378017792/photo/1) 
