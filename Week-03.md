@@ -10,7 +10,6 @@
   3. [Set up Github Pages](https://pages.github.com/)
 * [Slide notes](https://github.com/rebleo/infoWeb2020/blob/master/week03/week03.pdf)
 
-###### Week 3 Resources
 ###### Assignment for Monday:
 0. Finish setting up your Github Pages - depending on how class goes...
 1. Read: [Understanding Comics](https://docs.google.com/file/d/0B0vtKqkt0q-bNTk1MzlhMmYtMmMyNS00Yzc3LTgzMDEtMjEzNDI3ZmZjMzAx/edit) - Scott McCloud, 1993
