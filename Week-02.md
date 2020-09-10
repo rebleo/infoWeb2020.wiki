@@ -39,3 +39,5 @@
 * Rumana - [code](https://twitter.com/PandaRumana/status/1303816800711462917) and the [site](https://twitter.com/PandaRumana/status/1303816964050161669)
 * Gil - [code and site](https://github.com/gilroberts/webProgrammingClass/)
 * Wynne - [code](https://twitter.com/wynnedief/status/1304055484459220995). 
+* Amanda - [code](https://sites.google.com/fordham.edu/waysofseeingresponse/code?authuser=0) and [site](https://sites.google.com/fordham.edu/waysofseeingresponse/site?authuser=0)
+
