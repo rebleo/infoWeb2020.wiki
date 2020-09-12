@@ -15,3 +15,6 @@
 1. Read: [Understanding Comics](https://docs.google.com/file/d/0B0vtKqkt0q-bNTk1MzlhMmYtMmMyNS00Yzc3LTgzMDEtMjEzNDI3ZmZjMzAx/edit) - Scott McCloud, 1993
 2. Create a second webpage using HTML and a local HTTP Server to create a response to the reading. 
 3. Post a photo of your code and web page by your name below.
+
+###### Student Work:
+* Afrin- [code](https://github.com/ayasmin1/ayasmin1.github.io/blob/master/ComicsHW.html)
