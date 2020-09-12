@@ -17,4 +17,4 @@
 3. Post a photo of your code and web page by your name below.
 
 ###### Student Work:
-* Afrin- [code](https://github.com/ayasmin1/ayasmin1.github.io/blob/master/ComicsHW.html)
+* Afrin- [code](https://github.com/ayasmin1/ayasmin1.github.io/blob/master/ComicsHW.html) and [site](https://imgur.com/gallery/fGKYVsu)/The site wouldn't let me rearrange the order of my pictures
