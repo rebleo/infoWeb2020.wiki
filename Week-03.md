@@ -20,3 +20,4 @@
 * Afrin- [code](https://github.com/ayasmin1/ayasmin1.github.io/blob/master/ComicsHW.html) and [site](https://imgur.com/gallery/fGKYVsu)/The site wouldn't let me rearrange the order of my pictures
 * Kathy - [code](https://prnt.sc/ugdhv5) and the [site](https://prnt.sc/ugdh9j)
 * Abby- [code](https://i.imgur.com/XHDsXNL.png), [site](https://i.imgur.com/LXLjk8q.png)
+* Amanda = [code](https://sites.google.com/fordham.edu/understandingcomicsresponse/code?authuser=0) and [site](https://sites.google.com/fordham.edu/understandingcomicsresponse/site?authuser=0)
