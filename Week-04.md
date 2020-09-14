@@ -1,7 +1,6 @@
 #### Class 05 - Monday September 14
 * Discuss Understanding Comics Sites
-* Lecture + Demo: Intro to CSS and Review
-  * Unix, Local HTTP Server and the Web Dev Workflow
+* Lecture + Demo: review Unix, Local HTTP Server and the Web Dev Workflow
 * In class exercise - Web Dev workflow: Setting Up and pushing to Github Pages
 
 ###### HW for Thursday
