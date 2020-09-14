@@ -34,3 +34,4 @@
 * Wynne [code and site](https://sites.google.com/fordham.edu/understandingcomicswynne/home)
 * Andrew [code](https://twitter.com/AndrewGannon98/status/1305577351892303872) and [site](https://twitter.com/AndrewGannon98/status/1305578978074398726)
 * Jacob [Code and Site](https://imgur.com/a/pFr8EoO)
+* Peta - [code and site](https://twitter.com/PBainlardi/status/1305638098978603008?s=20)
