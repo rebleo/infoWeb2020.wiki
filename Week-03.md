@@ -33,3 +33,4 @@
 * Jazmin [code](https://imgur.com/a/HUr9vl1)[site](https://imgur.com/a/3mSVEBj)
 * Wynne [code and site](https://sites.google.com/fordham.edu/understandingcomicswynne/home)
 * Andrew [code](https://twitter.com/AndrewGannon98/status/1305577351892303872) and [site](https://twitter.com/AndrewGannon98/status/1305578978074398726)
+* Jacob [Code and Site](https://imgur.com/a/pFr8EoO)
