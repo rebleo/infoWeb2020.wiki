@@ -28,3 +28,4 @@
 * Anita - [code](https://twitter.com/AnitaDazzo/status/1305544836402024449) and [site](https://twitter.com/AnitaDazzo/status/1305544427268706304)
 * Gil - [code](https://github.com/gilroberts/webProgrammingClass/blob/master/secondPage.html), [site](https://github.com/gilroberts/webProgrammingClass/blob/master/secondPage_part1.png) and [site](https://github.com/gilroberts/webProgrammingClass/blob/master/secondPage_part2.png)
 * Muneeb- [code](https://imgur.com/a/EFcEEIp) and [site](https://imgur.com/a/QmVADzV)
+* Kelvin – [code](https://kpfb2350.weebly.com/code-due-914.html) and [site](https://kpfb2350.weebly.com/site-due-914.html)
