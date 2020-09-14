@@ -25,3 +25,4 @@
 * David - [code](https://github.com/dbono1/infoandweb/tree/master/hw2) and [site](https://dbono1.github.io/infoandweb/hw2/hw2.html)
 * Anuska - [code](https://ibb.co/vHJSw8V), [code](https://ibb.co/njsr1p3) and [site](https://ibb.co/BzwCwxc)
 * Sofia - [code](https://storm.cis.fordham.edu/~scioffi/code.pdf) and [site](https://storm.cis.fordham.edu/~scioffi/webPage.pdf) (I uploaded them as PDFs and they look a little funky)
+* Anita - [code](https://twitter.com/AnitaDazzo/status/1305544836402024449) and [site] (https://twitter.com/AnitaDazzo/status/1305544427268706304)
