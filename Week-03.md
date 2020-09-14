@@ -21,4 +21,4 @@
 * Kathy - [code](https://prnt.sc/ugdhv5) and the [site](https://prnt.sc/ugdh9j)
 * Abby- [code](https://i.imgur.com/XHDsXNL.png), [site](https://i.imgur.com/LXLjk8q.png)
 * Amanda - [code](https://sites.google.com/fordham.edu/understandingcomicsresponse/code?authuser=0) and [site](https://sites.google.com/fordham.edu/understandingcomicsresponse/site?authuser=0)
-* Rumana - [code](https://twitter.com/PandaRumana/status/1305328683209687042/photo/1) and the [site])(https://twitter.com/PandaRumana/status/1305328804672548864/photo/1)
+* Rumana - [code](https://twitter.com/PandaRumana/status/1305328683209687042/photo/1) and the [site](https://twitter.com/PandaRumana/status/1305328804672548864/photo/1)
