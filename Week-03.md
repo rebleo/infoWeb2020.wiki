@@ -22,3 +22,4 @@
 * Abby- [code](https://i.imgur.com/XHDsXNL.png), [site](https://i.imgur.com/LXLjk8q.png)
 * Amanda - [code](https://sites.google.com/fordham.edu/understandingcomicsresponse/code?authuser=0) and [site](https://sites.google.com/fordham.edu/understandingcomicsresponse/site?authuser=0)
 * Rumana - [code](https://twitter.com/PandaRumana/status/1305328683209687042/photo/1) and [site](https://twitter.com/PandaRumana/status/1305328804672548864/photo/1)
+* David - [code](https://github.com/dbono1/infoandweb/tree/master/hw2) and [site](https://dbono1.github.io/infoandweb/hw2/hw2.html)
