@@ -5,11 +5,11 @@
 * In class exercise - Web Dev workflow: Setting Up and pushing to Github Pages
 
 ###### HW for Thursday
-* Finish setting up your Github pages repo to act as your class website. 
-* Create a sitemap to plan out your site. 
-* Create an index file as your landing page that will link to each week's assignment site. Using CSS style as you like.
-* Push your page to Github and link by [your name on the home page of our wiki](https://github.com/rebleo/infoWeb2020/wiki)
-* Ask debugging questions on Slack. 
+* Ask and answer debugging / troubleshooting questions on Slack
+1. Finish setting up your Github pages repo to act as your class website. 
+2. Create an index file as your landing page that will link to each week's assignment site. Using CSS style as you like.
+3. Push your page to Github and link by [your name on the home page of our wiki](https://github.com/rebleo/infoWeb2020/wiki)
+
 
 ###### This week's readings:   
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
