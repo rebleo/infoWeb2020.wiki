@@ -1,6 +1,6 @@
 #### Class 05 - Monday September 14
 * Discuss Understanding Comics Sites
-* Lecture: Intro to CSS
+* Lecture + Demo: Intro to CSS and review web dev workflow
 * In class exercise - Setting Up and pushing to Github Pages
 
 ###### HW for Thursday
