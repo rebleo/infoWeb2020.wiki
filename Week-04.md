@@ -1,6 +1,11 @@
 #### Class 05 - Monday September 14
 * Discuss Understanding Comics Sites
-* Setting Up and pushing to Github Pages
+* Lecture: Intro to CSS
+* In class exercise - Setting Up and pushing to Github Pages
+
+###### HW for Thursday
+* Finish setting up your Github pages repo to act as your class website. 
+* Ask debugging questions on Slack. 
 
 ###### Week 4 Resources
 ###### Assignment for Thursday:
