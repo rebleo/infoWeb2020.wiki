@@ -10,7 +10,7 @@ Welcome to the infoWeb2020 wiki!
 * Muneeb 🤷🏽‍♂️
 * Gil 🥴
 * Abigail Meyer 🤠
-* Sofia 🦖
+* [Sofia 🦖](https://sofiabasil.github.io/sofiaBasil.git.io/)
 * David 𒐫
 * Anita🍪
 * Wynne 🗡️ 
