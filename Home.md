@@ -2,7 +2,7 @@ Welcome to the infoWeb2020 wiki!
 #### Class participants:
 * 💬 Rebecca's example - [title of my project](http://www.google.com)
 * Rumana 🐼
-* Jazmin 🌚
+* [Jazmin](https://jalifordham.github.io/jalifordham/) 🌚
 * Afrin 💫
 * [Kelvin](https://kelvpfb.github.io/) ✨
 * Kathy 🦋
