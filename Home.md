@@ -5,7 +5,7 @@ Welcome to the infoWeb2020 wiki!
 * [Jazmin](https://jalifordham.github.io/jalifordham/) 🌚
 * Afrin 💫
 * [Kelvin](https://kelvpfb.github.io/) ✨
-* Kathy 🦋
+* [Kathy](https://kathvsn.github.io/cisc2350.html) 🦋
 * Anuska 👑
 * Muneeb 🤷🏽‍♂️
 * Gil 🥴
