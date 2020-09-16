@@ -3,7 +3,7 @@ Welcome to the infoWeb2020 wiki!
 * 💬 Rebecca's example - [title of my project](http://www.google.com)
 * Rumana 🐼
 * [Jazmin](https://jalifordham.github.io/jalifordham/) 🌚
-* Afrin (https://ayasmin1.github.io/) 💫
+* [Afrin](https://ayasmin1.github.io/) 💫
 * [Kelvin](https://kelvpfb.github.io/) ✨
 * [Kathy](https://kathvsn.github.io/cisc2350.html) 🦋
 * Anuska 👑
