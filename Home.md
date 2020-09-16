@@ -14,7 +14,7 @@ Welcome to the infoWeb2020 wiki!
 * David 𒐫
 * Anita🍪
 * Wynne 🗡️ 
-* Will ∰
+* [Will](https://willwitek.github.io/) ∰
 * Jacob 🐸
 * Andrew 🇸🇪
 * Amanda🐒
