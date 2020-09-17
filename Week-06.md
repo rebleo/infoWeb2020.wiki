@@ -1,4 +1,5 @@
 #### Class 08 - Monday September 28
+* Intro to Net Art
 
 ###### Week 4 Resources
 ###### Assignment for Thursday:
