@@ -6,7 +6,7 @@ Welcome to the infoWeb2020 wiki!
 * [Afrin](https://ayasmin1.github.io/) 💫
 * [Kelvin](https://kelvpfb.github.io/) ✨
 * [Kathy](https://kathvsn.github.io/cisc2350.html) 🦋
-* Anuska 👑
+* [Anuska](https://anuskaikra.github.io/) 👑
 * Muneeb 🤷🏽‍♂️
 * [Gil 🥴](https://gilroberts.github.io/)
 * [Abigail Meyer 🤠](https://abigailmeyer.github.io/)
