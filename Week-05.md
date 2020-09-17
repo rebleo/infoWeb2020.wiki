@@ -3,7 +3,6 @@
 * Web Design: Site maps + Wireframes
 * Responsive Web 
   * Flex Display
-  * Grid Display
 * Intro to Design thinking presentations
 
 ###### [Week 5 Resources](https://github.com/rebleo/infoWeb2020/blob/master/week05/week05.md)
