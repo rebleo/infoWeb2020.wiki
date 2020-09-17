@@ -11,7 +11,6 @@
 * [Slide notes](https://github.com/rebleo/infoWeb2020/blob/master/week03/week03.pdf)
 
 ###### Assignment for Monday:
-0. Finish setting up your Github Pages - depending on how class goes...
 1. Read: [Understanding Comics](https://docs.google.com/file/d/0B0vtKqkt0q-bNTk1MzlhMmYtMmMyNS00Yzc3LTgzMDEtMjEzNDI3ZmZjMzAx/edit) - Scott McCloud, 1993
 2. Create a second webpage using HTML and a local HTTP Server to create a response to the reading. 
 3. Post a photo of your code and web page by your name below.
