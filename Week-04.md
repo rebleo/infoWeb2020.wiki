@@ -22,4 +22,6 @@
 * Intro to CSS
 
 ###### Assignment for Monday:
-* Response website to the readings.
+* Using four CSS properties that are new to you - create a response site to the readings. Post a link to your site by your name below. 
+
+###### Bush / Berners Lee response sites:
