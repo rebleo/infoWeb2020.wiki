@@ -1,7 +1,7 @@
 #### Class 06 - Monday September 21
 * Discuss HW
-* Site maps + Wireframes
-* Responsive Web Design
+* Web Design: Site maps + Wireframes
+* Responsive Web 
   * Flex Display
   * Grid Display
 * Intro to Design thinking presentations
