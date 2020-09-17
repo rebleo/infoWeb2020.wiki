@@ -8,7 +8,7 @@ Welcome to the infoWeb2020 wiki!
 * [Kathy](https://kathvsn.github.io/cisc2350.html) 🦋
 * Anuska 👑
 * Muneeb 🤷🏽‍♂️
-* [Gil 🥴] (https://gilroberts.github.io/)
+* [Gil 🥴](https://gilroberts.github.io/)
 * [Abigail Meyer 🤠](https://abigailmeyer.github.io/)
 * [Sofia 🦖](https://sofiabasil.github.io/sofiaBasil.git.io/)
 * [David 𒐫](https://dbono1.github.io/infoandweb/)
