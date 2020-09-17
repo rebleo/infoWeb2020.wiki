@@ -18,5 +18,8 @@
 
 
 #### Class 06 - Thursday September 17
+* Review class sites 
+* Intro to CSS
+
 ###### Assignment for Monday:
 * Response website to the readings.
