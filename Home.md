@@ -13,7 +13,7 @@ Welcome to the infoWeb2020 wiki!
 * [Sofia 🦖](https://sofiabasil.github.io/sofiaBasil.git.io/)
 * [David 𒐫](https://dbono1.github.io/infoandweb/)
 * Anita🍪
-* Wynne 🗡️ 
+* [Wynne](https://wynnedieffenbach.github.io/)
 * [Will](https://willwitek.github.io/) ∰
 * Jacob 🐸
 * [Andrew](https://agannon3.github.io/agannon3/) 🇸🇪 (still kinda figuring it out)
