@@ -29,7 +29,8 @@
 
 #### Class 07 - Thursday September 24
 * Grid Systems in Design 
-* Grid Display in CSS
+* Responsive Web 
+  * Grid Display
 * Work on Design Thinking Presentations
 
 ###### Assignment for Monday:
