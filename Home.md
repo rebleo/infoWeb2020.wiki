@@ -15,7 +15,7 @@ Welcome to the infoWeb2020 wiki!
 * Anita🍪
 * [Wynne🔪](https://wynnedieffenbach.github.io/)
 * [Will](https://willwitek.github.io/) ∰
-* Jacob 🐸
+* [Jacob](https://jacobnestle.github.io/) 🐸
 * [Andrew](https://agannon3.github.io/agannon3/) 🇸🇪 (still kinda figuring it out)
 * Amanda🐒
 * Tyra 🎀
