@@ -19,7 +19,8 @@
 
 #### Class 06 - Thursday September 17
 * Review class sites 
-* Intro to CSS
+* Intro to CSS 
+* CSS Box Model
 
 ###### Assignment for Monday:
 * Using four CSS properties that are new to you - create a response site to the readings. Post a link to your site by your name below. 
