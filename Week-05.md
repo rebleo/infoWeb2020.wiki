@@ -1,7 +1,6 @@
 #### Class 06 - Monday September 21
 * Discuss HW
 * Site maps + Wireframes
-* CSS Box Model
 * Design thinking / pair programming meetings
 
 ###### [Week 5 Resources](https://github.com/rebleo/infoWeb2020/blob/master/week05/week05.md)
