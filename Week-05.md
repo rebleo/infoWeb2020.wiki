@@ -10,7 +10,6 @@
 * [MDN Positioning Getting Started](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
 * [MDN Float Positioning Tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
 * Code Exercise - [Flexbox Froggie](https://flexboxfroggy.com/)
-* Read - [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) +[MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
 
 
 ###### Design thinking / pair programming project. In class presentations NEXT week. 
