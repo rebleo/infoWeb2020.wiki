@@ -1,5 +1,6 @@
 #### Class 06 - Monday September 21
-* Discuss response sites
+* Discuss HW
+* Site maps + Wireframes
 * CSS Box Model
 * Design thinking / pair programming meetings
 
