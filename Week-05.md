@@ -1,11 +1,17 @@
 #### Class 06 - Monday September 21
 * Discuss HW
 * Site maps + Wireframes
-* Design thinking / pair programming meetings
+* Responsive Web Design
+  * Flex Display
+  * Grid Display
+* Intro to Design thinking presentations
 
 ###### [Week 5 Resources](https://github.com/rebleo/infoWeb2020/blob/master/week05/week05.md)
 * [MDN Positioning Getting Started](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
 * [MDN Float Positioning Tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
+* Code Exercise - [Flexbox Froggie](https://flexboxfroggy.com/)
+* Read - [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) +[MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
+
 
 ###### Design thinking / pair programming project. In class presentations NEXT week. 
 * Design inspiration. In pairs, students will choose 1 art historical movement, design house, artist or designer they agree is awesome to create a 5-7 min presentation to the class. Share a brief introduction to the movements, artists, or designers and at least 5 images for each. It must be a visual artist - sorry no musicians (that would be too easy, right?).
@@ -23,6 +29,8 @@
 * Post a link to your Design Thinking Presentation Web Site (Slide Deck) .... TBD
 
 #### Class 07 - Thursday September 24
+* Grid Systems in Design 
+* Grid Display in CSS
 * Work on Design Thinking Presentations
 
 ###### Assignment for Monday:
