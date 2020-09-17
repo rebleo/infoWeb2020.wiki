@@ -16,7 +16,7 @@ Welcome to the infoWeb2020 wiki!
 * Wynne 🗡️ 
 * [Will](https://willwitek.github.io/) ∰
 * Jacob 🐸
-* Andrew 🇸🇪
+* Andrew [site](https://agannon3.github.io/agannon3/)🇸🇪 (still kinda figuring it out)
 * Amanda🐒
 * Tyra 🎀
 * Michael 👍 
