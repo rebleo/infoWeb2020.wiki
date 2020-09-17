@@ -21,4 +21,4 @@ Welcome to the infoWeb2020 wiki!
 * Tyra 🎀
 * Michael 👍 
 * Peta
-* Ryan 
+* [Ryan](https://github.com/Ryan1997123/infoWeb.git) 
