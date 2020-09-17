@@ -21,6 +21,7 @@
 * Review class sites 
 * Intro to CSS 
 * CSS Box Model
+* Intro to CSS positioning. 
 
 ###### Assignment for Monday:
 * Using four CSS properties that are new to you - create a response site to the readings. Post a link to your site by your name below. 
