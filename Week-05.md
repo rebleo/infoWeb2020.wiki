@@ -12,7 +12,7 @@
   * [Flexbox Froggie](https://flexboxfroggy.com/)
   * [Grid Garden](https://cssgridgarden.com/)
 
-###### Design thinking / pair programming project. In class presentations NEXT week. 
+###### Assignment: Design thinking / pair programming project. In class presentations NEXT week. 
 
 #### Class 07 - Thursday September 24
 * Grid Systems in Design 
