@@ -11,7 +11,7 @@ Welcome to the infoWeb2020 wiki!
 * [Gil 🥴](https://gilroberts.github.io/)
 * [Abigail Meyer 🤠](https://abigailmeyer.github.io/)
 * [Sofia 🦖](https://sofiabasil.github.io/sofiaBasil.git.io/)
-* [David 𒐫](https://dbono1.github.io/infoandweb/)
+* [David 𒐫](https://dbono1.github.io/)
 * [Anita🍪](https://anitadazzo.github.io/)
 * [Wynne🔪](https://wynnedieffenbach.github.io/)
 * [Will](https://willwitek.github.io/) ∰
