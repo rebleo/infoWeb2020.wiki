@@ -1,8 +1,6 @@
 #### Class 06 - Monday September 21
 * Discuss HW
 * Web Design: Site maps + Wireframes
-* Responsive Web 
-  * Flex Display
 * Intro to Design thinking presentations
 
 ###### [Week 5 Resources](https://github.com/rebleo/infoWeb2020/blob/master/week05/week05.md)
@@ -15,8 +13,5 @@
 ###### Assignment: Design thinking / pair programming project. In class presentations NEXT week. 
 
 #### Class 07 - Thursday September 24
-* Grid Systems in Design 
-* Responsive Web 
-  * Grid Display
 * Work on Design Thinking Presentations
 
