@@ -8,6 +8,7 @@
 * [Links to research](https://github.com/rebleo/infoWeb2020/blob/master/week05/week05.md)
 * [MDN Positioning Getting Started](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
 * [MDN Float Positioning Tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
+* [Week 05 lecture notes](https://drive.google.com/file/d/1KN3PpfADFeDDr3XvBIYw1OhsLKNAu2Vh/view?usp=sharing)
 
 ##### readings:
 * [What are wireframes?](https://balsamiq.com/learn/articles/what-are-wireframes/)
