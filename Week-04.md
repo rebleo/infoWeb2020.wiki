@@ -16,7 +16,7 @@
 
 ###### [Week 4 Resources](https://github.com/rebleo/infoWeb2020/tree/master/week04)
 ###### [more CSS positioning code](https://github.com/rebleo/intrntWeb_LC/tree/master/week03/code)
-
+###### [WEe 04 lecutre notes](https://drive.google.com/file/d/1OmLZXGqUh7iTgRnDMf1JN1mJxYHNDqaA/view?usp=sharing)
 
 #### Class 06 - Thursday September 17
 * Review class sites 
