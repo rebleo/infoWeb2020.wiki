@@ -14,5 +14,6 @@
 #### Class 09 - Thursday October 1
 * Intro to Net Art
 * Responsive Web 
+  * Flex Display
   * Grid Display
 ###### Assignment for Monday:
