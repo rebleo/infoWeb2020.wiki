@@ -1,5 +1,7 @@
 #### Class 08 - Monday September 28
-* Intro to Net Art
+* Design Thinking Presentations
+* Responsive Web 
+  * Flex Display
 
 ###### [Week 6 Resources](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
 * [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) 
@@ -9,4 +11,7 @@
 * Using HTML + CSS create an interactive self portraits
 
 #### Class 09 - Thursday October 1
+* Intro to Net Art
+* Responsive Web 
+  * Grid Display
 ###### Assignment for Monday:
