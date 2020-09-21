@@ -14,9 +14,10 @@
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
   * [Long Live the Web](http://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berners Lee, 2010 
 
-###### [Week 4 Resources](https://github.com/rebleo/infoWeb2020/tree/master/week04)
-###### [more CSS positioning code](https://github.com/rebleo/intrntWeb_LC/tree/master/week03/code)
-###### [WEe 04 lecutre notes](https://drive.google.com/file/d/1OmLZXGqUh7iTgRnDMf1JN1mJxYHNDqaA/view?usp=sharing)
+###### Week 4 Resources:
+* [Links to research](https://github.com/rebleo/infoWeb2020/tree/master/week04)
+* [more CSS positioning code](https://github.com/rebleo/intrntWeb_LC/tree/master/week03/code)
+* [Week 04 lecture notes](https://drive.google.com/file/d/1OmLZXGqUh7iTgRnDMf1JN1mJxYHNDqaA/view?usp=sharing)
 
 #### Class 06 - Thursday September 17
 * Review class sites 
