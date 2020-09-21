@@ -32,3 +32,4 @@
 - Kathy [site: bush and berners :)](https://kathvsn.github.io/week4.html)
 - Afrin [site](https://ayasmin1.github.io/weekfour.html)
 - [Rumana](https://rumanak.github.io/hw3.html)
+- Sofia: [Don't click](https://sofiabasil.github.io/sofiaBasil.git.io/Homework3/hw3.html)
