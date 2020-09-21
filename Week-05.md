@@ -4,7 +4,8 @@
 * Intro to Design thinking presentations
 * Pair meetings
 
-###### [Week 5 Resources](https://github.com/rebleo/infoWeb2020/blob/master/week05/week05.md)
+###### Week 5 Resources
+* [Links to research](https://github.com/rebleo/infoWeb2020/blob/master/week05/week05.md)
 * [MDN Positioning Getting Started](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
 * [MDN Float Positioning Tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
 
