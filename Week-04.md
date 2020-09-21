@@ -35,3 +35,4 @@
 - [Rumana](https://rumanak.github.io/hw3.html)
 - Sofia: [Don't click](https://sofiabasil.github.io/sofiaBasil.git.io/Homework3/hw3.html)
 - Anita: [site](https://anitadazzo.github.io/bushandberner.html)
+- Jacob [yeah](https://jacobnestle.github.io/Week4Site/Week4Site.html)
