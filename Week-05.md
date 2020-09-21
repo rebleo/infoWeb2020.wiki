@@ -32,7 +32,6 @@ Your slide deck website must include:
 ###### Assignment for Thursday:
   * Be in touch with your partner and come to class prepared to work on your project together.
 
-
 #### Class 07 - Thursday September 24
 * Pair programming / design thinking presentation studio 
 
