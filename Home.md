@@ -1,4 +1,4 @@
-[site](https://agannon3.github.io/homework/)Welcome to the infoWeb2020 wiki!
+Welcome to the infoWeb2020 wiki!
 #### Class participants:
 * 💬 Rebecca's example - [title of my project](http://www.google.com)
 * [Rumana](https://rumanak.github.io/) 🐼
@@ -16,7 +16,7 @@
 * [Wynne🔪](https://wynnedieffenbach.github.io/)
 * [Will](https://willwitek.github.io/) ∰
 * [Jacob](https://jacobnestle.github.io/) 🐸
-* [Andrew](https://agannon3.github.io/agannon3/) 🇸🇪 
+* [Andrew][site](https://agannon3.github.io/homework/) 🇸🇪 
 * [Amanda🐒](https://anmartin95.github.io/)
 * Tyra 🎀
 * Michael 👍 
