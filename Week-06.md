@@ -1,5 +1,14 @@
 #### Class 08 - Monday September 28
-* Design Thinking Presentations
+Design Thinking Presentations
+1. Gil, Kelvin + Wynne
+2. David + Muneeb
+3. Anuska + Rumana
+4. Anita + Will
+5. Kathy + Sofia
+6. Abby + Afrin
+7. Jazmin + Ryan
+8. Amanda + Andrew
+9. Jacob + Michael
 
 ###### Week 6 Resources:
 * [Response web dev lecture notes](https://drive.google.com/file/d/1rWgTIwFheNPbyAINLBb61m_r_sS8bN-E/view?usp=sharing)
