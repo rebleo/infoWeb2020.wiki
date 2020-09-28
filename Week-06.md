@@ -30,7 +30,8 @@ Design Thinking Presentations
 #### Class 09 - Thursday October 1
 * Intro to Net Art
 * Responsive Web 
-  * Flex Display
-  * Grid Display
+  * [Flex Display](https://developer.mozilla.org/en-US/docs/Web/CSS/flex)
+  * [Grid Display](https://developer.mozilla.org/en-US/docs/Web/CSS/grid)
+
 ###### Assignment for Monday:
 Using HTML + RESPONSIVE CSS create an interactive self portrait. Or inspired by the readings - some other Net Art piece.
