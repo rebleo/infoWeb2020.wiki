@@ -1,6 +1,7 @@
 #### Class 10 - Monday October 5
 * Responsive Web 
   * Grid Display 
+* Web Design
 
 ###### Week 7 Resources
 
