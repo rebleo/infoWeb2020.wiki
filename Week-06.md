@@ -2,14 +2,14 @@
 Design Thinking Presentations
 1. [Gil, Kelvin + Wynne](https://kelvpfb.github.io/haring-slides/keith.html)
 2. [David + Muneeb](https://dbono1.github.io/slideshow/project.html)
-3. Anuska + Rumana
+3. [Anuska + Rumana](https://rumanak.github.io/Versace/pages/title.html)
 4. [Anita + Will](https://willwitek.github.io/Haring/)
 5. [Kathy + Sofia](https://kathvsn.github.io/vangogh/slides/index.html)
 6. [Abby + Afrin](https://ayasmin1.github.io/madonnamain.html)
 7. [Jazmin + Ryan](https://jalifordham.github.io/jalifordham/harlemrenaissance.html)
 8. [Amanda + Andrew](https://anmartin95.github.io/gideonRubin.html)
-9. [Jacob + Michael](
-https://jacobnestle.github.io/BobRoss/Ross1.html)
+9. Jacob + Michael
+
 #### Week 6 Resources:
   * [Response web dev lecture notes](https://drive.google.com/file/d/1rWgTIwFheNPbyAINLBb61m_r_sS8bN-E/view?usp=sharing)
   * [links to reserach](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
