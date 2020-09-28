@@ -1,6 +1,6 @@
 #### Class 08 - Monday September 28
 Design Thinking Presentations
-1. Gil, Kelvin + Wynne
+1. [Gil, Kelvin + Wynne](https://kelvpfb.github.io/haring-slides/keith.html)
 2. David + Muneeb
 3. Anuska + Rumana
 4. Anita + Will
