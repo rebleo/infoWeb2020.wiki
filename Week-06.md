@@ -8,7 +8,7 @@ Design Thinking Presentations
 6. [Abby + Afrin](https://ayasmin1.github.io/madonnamain.html)
 7. [Jazmin + Ryan](https://jalifordham.github.io/jalifordham/harlemrenaissance.html)
 8. [Amanda + Andrew](https://anmartin95.github.io/gideonRubin.html)
-9. Jacob + Michael
+9. [Jacob + Michael](https://jacobnestle.github.io/BobRoss/Ross1.html)
 
 #### Week 6 Resources:
   * [Response web dev lecture notes](https://drive.google.com/file/d/1rWgTIwFheNPbyAINLBb61m_r_sS8bN-E/view?usp=sharing)
