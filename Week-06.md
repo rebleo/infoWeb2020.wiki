@@ -6,7 +6,7 @@ Design Thinking Presentations
 4. Anita + Will
 5. Kathy + Sofia
 6. Abby + Afrin
-7. Jazmin + Ryan
+7. [Jazmin + Ryan](https://jalifordham.github.io/jalifordham/harlemrenaissance.html)
 8. Amanda + Andrew
 9. Jacob + Michael
 
