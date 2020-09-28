@@ -4,7 +4,7 @@ Design Thinking Presentations
 2. David + Muneeb
 3. Anuska + Rumana
 4. Anita + Will
-5. Kathy + Sofia
+5. [Kathy + Sofia](https://kathvsn.github.io/vangogh/slides/index.html)
 6. Abby + Afrin
 7. [Jazmin + Ryan](https://jalifordham.github.io/jalifordham/harlemrenaissance.html)
 8. Amanda + Andrew
