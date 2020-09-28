@@ -33,4 +33,4 @@ Design Thinking Presentations
   * Flex Display
   * Grid Display
 ###### Assignment for Monday:
-* Using HTML + RESPONSIVE CSS create an interactive self portrait. Or inspired by the readings - some other Net Art piece.
+Using HTML + RESPONSIVE CSS create an interactive self portrait. Or inspired by the readings - some other Net Art piece.
