@@ -10,10 +10,12 @@ Design Thinking Presentations
 8. Amanda + Andrew
 9. Jacob + Michael
 
-###### Week 6 Resources:
-* [Response web dev lecture notes](https://drive.google.com/file/d/1rWgTIwFheNPbyAINLBb61m_r_sS8bN-E/view?usp=sharing)
-* [links to reserach](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
-
+#### Week 6 Resources:
+  * [Response web dev lecture notes](https://drive.google.com/file/d/1rWgTIwFheNPbyAINLBb61m_r_sS8bN-E/view?usp=sharing)
+  * [links to reserach](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
+* Tech Readings:
+  * [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) 
+  * [MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
 * Code Exercise:
   * [Flexbox Froggie](https://flexboxfroggy.com/)
   * [Grid Garden](https://cssgridgarden.com/)
