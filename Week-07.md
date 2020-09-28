@@ -1,4 +1,5 @@
 #### Class 10 - Monday October 5
+* Design Thinking - Peta + Tyra
 * Responsive Web 
   * Grid Display 
 * Web Design
