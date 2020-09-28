@@ -3,7 +3,7 @@ Design Thinking Presentations
 1. [Gil, Kelvin + Wynne](https://kelvpfb.github.io/haring-slides/keith.html)
 2. [David + Muneeb](https://dbono1.github.io/slideshow/project.html)
 3. Anuska + Rumana
-4. Anita + Will
+4. [Anita + Will](https://willwitek.github.io/Haring/)
 5. [Kathy + Sofia](https://kathvsn.github.io/vangogh/slides/index.html)
 6. Abby + Afrin
 7. [Jazmin + Ryan](https://jalifordham.github.io/jalifordham/harlemrenaissance.html)
