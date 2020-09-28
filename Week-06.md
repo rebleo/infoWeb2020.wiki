@@ -28,6 +28,9 @@ Design Thinking Presentations
 * If an artwork from the reading interests you - do more research. Many of the works cited can be found here: [NET ART ANTHOLOGY](https://anthology.rhizome.org/) Start coming up with ideas for an interactive self portrait or other net art website due Monday. 
 
 #### Class 09 - Thursday October 1
+* Design Thinking Presentations
+  * [Anuska + Rumana](https://rumanak.github.io/Versace/pages/title.html)
+  * [Jazmin + Ryan](https://jalifordham.github.io/jalifordham/harlemrenaissance.html)
 * Intro to Net Art
 * Responsive Web 
   * [Flex Display](https://developer.mozilla.org/en-US/docs/Web/CSS/flex)
