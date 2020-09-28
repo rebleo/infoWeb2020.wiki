@@ -25,7 +25,7 @@ Design Thinking Presentations
 * Read:
   1. [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Greene, 2014
   2. [USING POWERPOINT, ARTISTS ASK HOW PERFORMATIVE PRESENTATIONS SHAPE OUR THINKING](https://www.artnews.com/art-in-america/features/artists-using-powerpoint-critique-rhetorical-strategies-tan-lin-tony-cokes-david-byrne-1202676971/) - Mattern, 2020
-* Create a Week06 assignment webpage. Write a response to the reading. If an artwork interests you - do more research. Many of the works cited can be found here: [NET ART ANTHOLOGY](https://anthology.rhizome.org/)
+* If an artwork from the reading interests you - do more research. Many of the works cited can be found here: [NET ART ANTHOLOGY](https://anthology.rhizome.org/) Start coming up with ideas for an interactive self portrait or other net art website due Monday. 
 
 #### Class 09 - Thursday October 1
 * Intro to Net Art
