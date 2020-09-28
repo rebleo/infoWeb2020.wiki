@@ -20,7 +20,10 @@ Design Thinking Presentations
   * [Grid Garden](https://cssgridgarden.com/)
 
 ###### Assignment for Thursday:
-* Using HTML + CSS create an interactive self portraits
+* Code Exercise: [Flexbox Froggie](https://flexboxfroggy.com/)
+* Read (for Monday):
+  1. [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Greene, 2014
+  2. [USING POWERPOINT, ARTISTS ASK HOW PERFORMATIVE PRESENTATIONS SHAPE OUR THINKING](https://www.artnews.com/art-in-america/features/artists-using-powerpoint-critique-rhetorical-strategies-tan-lin-tony-cokes-david-byrne-1202676971/) - Mattern, 2020
 
 #### Class 09 - Thursday October 1
 * Intro to Net Art
@@ -28,3 +31,4 @@ Design Thinking Presentations
   * Flex Display
   * Grid Display
 ###### Assignment for Monday:
+* Using HTML + RESPONSIVE CSS create an interactive self portrait. Or inspired by the readings - some other Net Art piece.
