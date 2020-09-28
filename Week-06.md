@@ -5,7 +5,7 @@ Design Thinking Presentations
 3. Anuska + Rumana
 4. [Anita + Will](https://willwitek.github.io/Haring/)
 5. [Kathy + Sofia](https://kathvsn.github.io/vangogh/slides/index.html)
-6. Abby + Afrin
+6. Abby + Afrin(https://ayasmin1.github.io/madonnamain.html)
 7. [Jazmin + Ryan](https://jalifordham.github.io/jalifordham/harlemrenaissance.html)
 8. [Amanda + Andrew](https://anmartin95.github.io/gideonRubin.html)
 9. Jacob + Michael
