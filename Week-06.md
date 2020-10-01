@@ -11,15 +11,13 @@ Design Thinking Presentations
 9. [Jacob + Michael](https://jacobnestle.github.io/BobRoss/Ross1.html)
 
 #### Week 6 Resources:
-  * [Response web dev lecture notes](https://drive.google.com/file/d/1rWgTIwFheNPbyAINLBb61m_r_sS8bN-E/view?usp=sharing)
-  * [links to reserach](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
-
+* [Response web dev lecture notes](https://drive.google.com/file/d/1rWgTIwFheNPbyAINLBb61m_r_sS8bN-E/view?usp=sharing)
+* [links to reserach](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
 * Code Exercise:
   * [Flexbox Froggie](https://flexboxfroggy.com/)
   * [Grid Garden](https://cssgridgarden.com/)
 
 ###### Assignment for Thursday:
-* Code Exercise: [Flexbox Froggie](https://flexboxfroggy.com/)
 * Read:
   1. [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Greene, 2014
   2. [USING POWERPOINT, ARTISTS ASK HOW PERFORMATIVE PRESENTATIONS SHAPE OUR THINKING](https://www.artnews.com/art-in-america/features/artists-using-powerpoint-critique-rhetorical-strategies-tan-lin-tony-cokes-david-byrne-1202676971/) - Mattern, 2020
@@ -35,4 +33,6 @@ Design Thinking Presentations
   * [Grid Display](https://developer.mozilla.org/en-US/docs/Web/CSS/grid)
 
 ###### Assignment for Monday:
-Using HTML + RESPONSIVE CSS create an interactive self portrait. Or inspired by the readings - some other Net Art piece. You could also choose an existing work from art history - graphic design or abstract work (think the box model) - try to recreate it using HTML + CSS.
+* Code Exercise: [Flexbox Froggie](https://flexboxfroggy.com/)
+* For Wednesday next week:
+Using HTML + CSS Flex or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS.
