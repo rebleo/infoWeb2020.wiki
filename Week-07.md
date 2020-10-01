@@ -12,6 +12,9 @@
   * [MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
 
 ###### Assignment for Thursday:
+Using CSS Flex or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS. Post a link to your work tbd.
 
 #### Class 11 - Thursday October 8
+* Discuss interactive art sites
+
 ###### Assignment for Monday:
