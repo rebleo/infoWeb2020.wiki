@@ -37,4 +37,4 @@ Design Thinking Presentations
   * [Grid Display](https://developer.mozilla.org/en-US/docs/Web/CSS/grid)
 
 ###### Assignment for Monday:
-Using HTML + RESPONSIVE CSS create an interactive self portrait. Or inspired by the readings - some other Net Art piece.
+Using HTML + RESPONSIVE CSS create an interactive self portrait. Or inspired by the readings - some other Net Art piece. You could also choose an existing work from art history - graphic design or abstract work (think the box model) - try to recreate it using HTML + CSS.
