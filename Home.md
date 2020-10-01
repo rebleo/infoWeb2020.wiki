@@ -20,5 +20,5 @@ Welcome to the infoWeb2020 wiki!
 * [Amanda🐒](https://anmartin95.github.io/)
 * Tyra 🎀
 * Michael 👍 
-* Peta
+* [Peta](https://petabainlardi.github.io/)
 * [Ryan](https://ryan1997123.github.io/infoWeb/) 
