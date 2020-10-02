@@ -12,7 +12,7 @@ Design Thinking Presentations
 
 #### Week 6 Resources:
 * [Response web dev notes - init](https://drive.google.com/file/d/1rWgTIwFheNPbyAINLBb61m_r_sS8bN-E/view?usp=sharing)
-* [class lecture notes including net art](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.pdf)
+* [Thursday lecture notes including net art + flex display](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.pdf)
 * [links to reserach](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
 * [ex flex code we didn't get to - will go over Monday](https://github.com/rebleo/infoWeb2020/tree/master/week05/code)
 * Code Exercise:
