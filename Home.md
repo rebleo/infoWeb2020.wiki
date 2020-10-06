@@ -18,7 +18,7 @@ Welcome to the infoWeb2020 wiki!
 * [Jacob](https://jacobnestle.github.io/) 🐸
 * [Andrew](https://agannon3.github.io/homework/) 🇸🇪 
 * [Amanda🐒](https://anmartin95.github.io/)
-* Tyra 🎀
+* [Tyra](https://ttrinidad1.github.io/) 🎀
 * Michael 👍 
 * [Peta](https://petabainlardi.github.io/)
 * [Ryan](https://ryan1997123.github.io/infoWeb/) 
