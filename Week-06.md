@@ -38,4 +38,4 @@ Design Thinking Presentations
 ###### Assignment for Monday:
 * Code Exercise: [Flexbox Froggie](https://flexboxfroggy.com/)
 * For Thursday next week:
-Using HTML + CSS Flex or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS.
+Using HTML + CSS Flex or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS. Post a link to your [hw here](https://github.com/rebleo/infoWeb2020/wiki/Week-07#web-works). 
