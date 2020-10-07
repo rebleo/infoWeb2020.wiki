@@ -1,8 +1,3 @@
-#### Class 10 - Monday October 5
-* Design Thinking - Peta + Tyra
-* Responsive Web 
-  * Grid Display 
-
 ###### Week 7 Resources
 * Code Exercise:
   * [Flexbox Froggie](https://flexboxfroggy.com/)
@@ -16,7 +11,10 @@
 Using CSS Flex or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS. Post a link to your work tbd.
 
 #### Class 11 - Thursday October 8
+* Design Thinking - Peta + Tyra
 * Discuss interactive art sites
+* Responsive Web 
+  * Grid Display
 
 ###### Web Works:
 * Rebecca - [my great work]()
