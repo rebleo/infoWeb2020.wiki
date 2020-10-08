@@ -7,8 +7,9 @@
 * [CSS animation links](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
 
 ###### Assignment for Thursday:
-Midterm project description, site Maps + wireframes Due - hosted at a url on your Github pages site + linked from [below]
+Midterm project description, site Maps + wireframes Due - hosted at a url on your Github pages site + linked from [below](https://github.com/rebleo/infoWeb2020/wiki/Week-08#midterm-project-idea-sites)
 
 #### Class 13 - Thursday October 14
+* Midterm project discussion
 
 ###### Midterm Project idea sites:
