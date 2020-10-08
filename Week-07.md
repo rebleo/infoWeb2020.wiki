@@ -11,9 +11,11 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 
 #### Class 11 - Thursday October 8
 * Design Thinking - Peta + Tyra
-* Discuss interactive art sites
+* Discuss interactive art sites pt. 1
+* Web Design - color, grids, typography
 * Responsive Web 
   * Grid Display
+* Image files for the web
 
 ###### Web Works:
 * Rebecca - [my great work]()
