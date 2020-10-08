@@ -18,7 +18,6 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 * Web Design - color, grids, typography
 * Responsive Web 
   * Grid Display
-* Image files for the web
 * [Intro to Midterm](https://github.com/rebleo/infoWeb2020/blob/master/week07/mdtrm.pdf)
 ###### Assignment for Monday:
 * Finish your NET.ART website. post below. 
