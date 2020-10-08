@@ -19,8 +19,8 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 * Intro to Midterm
 ###### Assignment for Monday:
 * Finish your NET.ART website. post below. 
+* Come up with an idea for your midterm project. Start working on the wireframe and sitemap due Thursday 10/15.
 
-* Come up with an idea for your midterm project
 ###### Web Works:
 * Rebecca - [my great work]()
 * kathy [yeah](https://kathvsn.github.io/netart/index.html)
