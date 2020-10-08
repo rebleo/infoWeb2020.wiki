@@ -17,7 +17,10 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
   * Grid Display
 * Image files for the web
 * Intro to Midterm
+###### Assignment for Monday:
+* Finish your NET.ART website. post below. 
 
+* Come up with an idea for your midterm project
 ###### Web Works:
 * Rebecca - [my great work]()
 * kathy [yeah](https://kathvsn.github.io/netart/index.html)
