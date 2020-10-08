@@ -16,6 +16,7 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 * Responsive Web 
   * Grid Display
 * Image files for the web
+* Intro to Midterm
 
 ###### Web Works:
 * Rebecca - [my great work]()
