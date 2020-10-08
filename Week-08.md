@@ -1,4 +1,7 @@
 #### Class 12 - Monday October 12
+* Discuss student net art sites
+* CSS Animation
+*
 
 ###### Week 8 Resources
 * [CSS animation links](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
