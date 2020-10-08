@@ -8,6 +8,7 @@
   * [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) 
   * [MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
 * [Rhizome Net Art Anthology](https://anthology.rhizome.org/)
+* [Lecture Notes](https://github.com/rebleo/infoWeb2020/blob/master/week07/week07.pdf)
 ###### Assignment for Wednesday 10/14:
 Using CSS Flex or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS. Post a link to your work tbd.
 
