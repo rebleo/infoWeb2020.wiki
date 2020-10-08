@@ -2,10 +2,12 @@
 * Code Exercise:
   * [Flexbox Froggie](https://flexboxfroggy.com/)
   * [Grid Garden](https://cssgridgarden.com/)
+* [MDN on Responsive Web](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design)
+* CSS Tricks - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) + [Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * Tech Readings:
   * [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) 
   * [MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
-
+* [Rhizome Net Art Anthology](https://anthology.rhizome.org/)
 ###### Assignment for Thursday:
 Using CSS Flex or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS. Post a link to your work tbd.
 
