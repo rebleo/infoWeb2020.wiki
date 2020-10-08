@@ -18,4 +18,4 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 ###### Web Works:
 * Rebecca - [my great work]()
 * kathy [yeah](https://kathvsn.github.io/netart/index.html)
-* will - [it's so responsive](https://willwitek.github.io/SelfPortrait/)
+* will - [mobile-friendly](https://willwitek.github.io/SelfPortrait/)
