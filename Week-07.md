@@ -39,5 +39,5 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 * [Andrew](https://agannon3.github.io/selfportrait2/)
 * [Anuska Site](https://anuskaikra.github.io/netart.html)
 * [Jacob](https://jacobnestle.github.io/Art/Art.html)
-* [Gil](https://gilroberts.github.io/project5.html)
+* self portrait net art [Gil](https://gilroberts.github.io/project5.html)
  
