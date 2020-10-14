@@ -35,4 +35,5 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 * [If I were locations](https://sofiabasil.github.io/sofiaBasil.git.io/webArt/netArt.html) - Sofia 
 * [Jazmin](https://jalifordham.github.io/jalifordham/pagefour.html)
 * [Anita](https://anitadazzo.github.io/portrait/index.html)
+* [Abigail](https://abigailmeyer.github.io/selfportraitmp.html)
  
