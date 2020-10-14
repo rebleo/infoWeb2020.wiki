@@ -12,6 +12,6 @@
 Midterm project description, site Maps + wireframes Due - hosted at a url on your Github pages site and post a link [below](https://github.com/rebleo/infoWeb2020/wiki/Week-08#midterm-project-idea-sites)
 
 #### Class 13 - Thursday October 14
-* Midterm project discussion
+Midterm project discussion
 
 ###### Midterm Project idea sites:
