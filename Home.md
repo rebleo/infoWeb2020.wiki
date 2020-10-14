@@ -1,6 +1,5 @@
 Welcome to the infoWeb2020 wiki!
 #### Class participants:
-* 💬 Rebecca's example - [title of my project](http://www.google.com)
 * [Rumana](https://rumanak.github.io/) 🐼
 * [Jazmin](https://jalifordham.github.io/jalifordham/) 🌚
 * [Afrin](https://ayasmin1.github.io/) 💫
