@@ -40,4 +40,5 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 * [Anuska Site](https://anuskaikra.github.io/netart.html)
 * [Jacob](https://jacobnestle.github.io/Art/Art.html)
 * self portrait net art [Gil](https://gilroberts.github.io/project5.html)
+* Amanda's site [about her dog](https://anmartin95.github.io/week07/charlie.html)
  
