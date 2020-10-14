@@ -34,4 +34,5 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 * [Follow Wynne on Myspace!!](https://wynnedieffenbach.github.io/portrait.html)
 * [If I were locations](https://sofiabasil.github.io/sofiaBasil.git.io/webArt/netArt.html) - Sofia 
 * [Jazmin](https://jalifordham.github.io/jalifordham/pagefour.html)
+* [Anita] (https://anitadazzo.github.io/portrait/index.html)
  
