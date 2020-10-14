@@ -28,5 +28,5 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 * will - [mobile-friendly](https://willwitek.github.io/SelfPortrait/)
 * [kelvin](https://kelvpfb.github.io/int-art/kpfb.html)
 * David [Crito](https://dbono1.github.io/hw5-netart/hw5-start.html)
-* Ryan [homework](https://ryan1997123.github.io/infoWeb/week07/hwkpg1.html)
+* Ryan [homework](https://ryan1997123.github.io/infoWeb/week07/hwkpg01.html)
 * [Rumana](https://rumanak.github.io/art/glitch.html)
