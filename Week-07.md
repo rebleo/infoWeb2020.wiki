@@ -31,3 +31,4 @@ Using CSS Flex or Grid display create an interactive artwork. It can be inspired
 * Ryan [homework](https://ryan1997123.github.io/infoWeb/week07/hwkpg1.html)
 * [Rumana](https://rumanak.github.io/art/glitch.html)
 * Welcome to the world of moi: [Afrin](https://ayasmin1.github.io/selfportrait.html)
+* [Follow Wynne on Myspace!!] (https://wynnedieffenbach.github.io/portrait.html)
