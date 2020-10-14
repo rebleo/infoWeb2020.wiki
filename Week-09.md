@@ -1,25 +1,25 @@
 #### Class 14 - Monday October 19
-Anuska
-
-Afrin
-
-Jazmin
-
-Tyra
-
-Ryan
-
-Jacob
-
-Abigail Meyer
-
-Rumana
-
-Wynne
-
-
-###### Week 4 Resources
-###### Assignment for Thursday:
+1. Anuska
+2. Afrin
+3. Jazmin
+4. Tyra
+5. Ryan
+6. Jacob
+7. Abigail Meyer
+8. Rumana
 
 #### Class 15 - Thursday October 22
-###### Assignment for Monday:
+User Testing:
+1. Wynne
+2. Kelvin
+3. Gil
+4. Amanda
+5. Andrew
+6. Will
+7. Peta
+8. David
+9. Michael
+10. Anita
+11. Kathy
+12. Sofia
+13. Muneeb
