@@ -6,6 +6,7 @@
 ###### Week 8 Resources
 * [Lecture notes - animation + image file types](https://github.com/rebleo/infoWeb2020/blob/master/week08/week08.pdf)
 * [CSS animation links](https://github.com/rebleo/infoWeb2020/blob/master/week06/week06.md)
+* [intro JS code](https://github.com/rebleo/infoWeb2020/tree/master/week08/code)
 
 ###### Assignment for Thursday:
 Midterm project description, site Maps + wireframes Due - hosted at a url on your Github pages site and post a link [below](https://github.com/rebleo/infoWeb2020/wiki/Week-08#midterm-project-idea-sites)
