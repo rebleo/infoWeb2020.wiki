@@ -16,3 +16,4 @@ Midterm project discussion
 
 ###### Midterm Project idea sites:
 * [Afrin](https://ayasmin1.github.io/midtermproposal.html)
+* [Kelvin](https://kelvpfb.github.io/much-ado-1.html)
