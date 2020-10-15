@@ -28,3 +28,4 @@ Midterm project discussion
 * [Amanda](https://anmartin95.github.io/week08/midterm.html)
 * [Jacob](https://jacobnestle.github.io/MidtermProposal/Proposal.html)
 * [David](https://dbono1.github.io/midterm/proposal/proposal.html)
+* [Anuska](https://anuskaikra.github.io/citizens.html)
