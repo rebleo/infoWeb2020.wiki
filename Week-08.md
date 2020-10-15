@@ -24,3 +24,4 @@ Midterm project discussion
 * [Anita](https://anitadazzo.github.io/midtermIdea/midterm.html)
 * [Andrew](https://agannon3.github.io/MidtermProject/)
 * [Will](https://willwitek.github.io/Midterm/)
+* [Ryan](https://ryan1997123.github.io/infoWeb/week08/wfandsmpage.html)
