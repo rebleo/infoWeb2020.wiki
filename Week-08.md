@@ -23,3 +23,4 @@ Midterm project discussion
 * [Rumana](https://rumanak.github.io/Midterm/intro.html)
 * [Anita](https://anitadazzo.github.io/midtermIdea/midterm.html)
 * [Andrew](https://agannon3.github.io/MidtermProject/)
+* [Will](https://willwitek.github.io/Midterm/)
