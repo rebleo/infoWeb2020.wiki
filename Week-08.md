@@ -20,3 +20,4 @@ Midterm project discussion
 * [Jazmin](https://jalifordham.github.io/jalifordham/midtermdraft.html)
 * [Kathy](https://kathvsn.github.io/midterm_plan/)
 * [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/proposal.html)
+* [Rumana](https://rumanak.github.io/Midterm/intro.html)
