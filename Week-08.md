@@ -29,3 +29,4 @@ Midterm project discussion
 * [Jacob](https://jacobnestle.github.io/MidtermProposal/Proposal.html)
 * [David](https://dbono1.github.io/midterm/proposal/proposal.html)
 * [Anuska](https://anuskaikra.github.io/citizens.html)
+* [Abigail] (https://abigailmeyer.github.io/midtermsmwf.html)
