@@ -19,3 +19,4 @@ Midterm project discussion
 * [Kelvin](https://kelvpfb.github.io/much-ado-1.html)
 * [Jazmin](https://jalifordham.github.io/jalifordham/midtermdraft.html)
 * [Kathy](https://kathvsn.github.io/midterm_plan/)
+* [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/proposal.html)
