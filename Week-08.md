@@ -15,3 +15,4 @@ Midterm project description, site Maps + wireframes Due - hosted at a url on you
 Midterm project discussion
 
 ###### Midterm Project idea sites:
+* [Afrin](https://ayasmin1.github.io/midtermproposal.html)
