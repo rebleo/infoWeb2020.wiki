@@ -21,3 +21,4 @@ Midterm project discussion
 * [Kathy](https://kathvsn.github.io/midterm_plan/)
 * [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/proposal.html)
 * [Rumana](https://rumanak.github.io/Midterm/intro.html)
+* [Anita](https://anitadazzo.github.io/midtermIdea/midterm.html)
