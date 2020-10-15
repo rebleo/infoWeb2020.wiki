@@ -26,3 +26,4 @@ Midterm project discussion
 * [Will](https://willwitek.github.io/Midterm/)
 * [Ryan](https://ryan1997123.github.io/infoWeb/week08/wfandsmpage.html)
 * [Amanda](https://anmartin95.github.io/week08/midterm.html)
+* [Jacob](https://jacobnestle.github.io/MidtermProposal/Proposal.html)
