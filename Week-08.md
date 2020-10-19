@@ -30,3 +30,4 @@ Midterm project discussion
 * [David](https://dbono1.github.io/midterm/proposal/proposal.html)
 * [Anuska](https://anuskaikra.github.io/citizens.html)
 * [Abigail](https://abigailmeyer.github.io/midtermsmwf.html)
+* [Muneeb] (https://mbaig6.github.io/midterm%20wireframe/midterm.html)
