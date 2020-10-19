@@ -1,7 +1,9 @@
 #### Class 16 - Monday October 26
-Quick Midterm critique
+* Intro to JS 
+* In-class code studio
 
-###### U
+###### 
 
 
 #### Class 17 - Thursday October 29
+Quick Midterm critique
