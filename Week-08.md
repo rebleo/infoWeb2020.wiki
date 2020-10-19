@@ -31,3 +31,4 @@ Midterm project discussion
 * [Anuska](https://anuskaikra.github.io/citizens.html)
 * [Abigail](https://abigailmeyer.github.io/midtermsmwf.html)
 * [Muneeb](https://mbaig6.github.io/midterm%20wireframe/midterm.html)
+* [Peta](http://petabainlardi.github.io/midtermidea/midterm.html)
