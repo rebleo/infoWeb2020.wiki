@@ -1,5 +1,5 @@
 #### Class 14 - Monday October 19
-* User Testing Group 1:
+###### User Testing Group 1:
 1. Anuska
 2. [Afrin](https://ayasmin1.github.io/mentalh.html)
 3. [Jazmin (not quite done yet but here is the skeleton)](https://jalifordham.github.io/jalifordham/midterm.html) also, please see my [Wireframe](https://jalifordham.github.io/jalifordham/midtermdraft.html) again
@@ -7,7 +7,7 @@
 5. [Ryan](https://ryan1997123.github.io/infoWeb/midterm/home.html)
 6. [Kathy](https://kathvsn.github.io/prototype/)
 
-* User Testing Group 2:
+###### User Testing Group 2:
 7. [Jacob](https://jacobnestle.github.io/Test/Home.html)
 8. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
 9. [Rumana](https://rumanak.github.io/Midterm/intro.html)
