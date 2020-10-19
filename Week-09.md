@@ -28,3 +28,5 @@ User Testing:
 10. Anita
 12. Sofia
 13. Muneeb
+
+#### Finished midterm projects are due posted to the wiki October 28 at 11:59pm
