@@ -11,10 +11,11 @@
 1. [Jacob](https://jacobnestle.github.io/Test/Home.html)
 2. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
 3. [Rumana](https://rumanak.github.io/Midterm/intro.html)
-4. Peta
+
 
 #### Class 15 - Thursday October 22
 User Testing:
+0. Peta
 1. Wynne
 2. Kelvin
 3. Gil
