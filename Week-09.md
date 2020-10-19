@@ -15,7 +15,6 @@
 
 #### Class 15 - Thursday October 22
 User Testing:
-0. Peta
 1. Wynne
 2. Kelvin
 3. Gil
