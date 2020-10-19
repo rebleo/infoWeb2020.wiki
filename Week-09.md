@@ -8,6 +8,7 @@
 7. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
 8. [Rumana](https://rumanak.github.io/Midterm/intro.html)
 9. [Kathy](https://kathvsn.github.io/prototype/)
+10. Peta
 
 #### Class 15 - Thursday October 22
 User Testing:
