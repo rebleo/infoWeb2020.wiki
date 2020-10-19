@@ -5,7 +5,7 @@
 4. Tyra
 5. [Ryan](https://ryan1997123.github.io/infoWeb/midterm/home.html)
 6. Jacob
-7. Abigail Meyer
+7. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
 8. Rumana
 
 #### Class 15 - Thursday October 22
