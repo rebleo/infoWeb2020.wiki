@@ -12,6 +12,7 @@
 2. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
 3. [Rumana](https://rumanak.github.io/Midterm/intro.html)
 
+##### Don't forget to utilize your Slack channel to get feedback while outside of in-class user testing...
 
 #### Class 15 - Thursday October 22
 User Testing:
