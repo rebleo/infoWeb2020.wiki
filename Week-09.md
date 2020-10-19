@@ -5,7 +5,7 @@ Uster Testing Group 1:
 3. [Jazmin (not quite done yet but here is the skeleton)](https://jalifordham.github.io/jalifordham/midterm.html) also, please see my [Wireframe](https://jalifordham.github.io/jalifordham/midtermdraft.html) again
 4. Tyra
 5. [Ryan](https://ryan1997123.github.io/infoWeb/midterm/home.html)
-6. Jacob
+6. [Jacob](https://jacobnestle.github.io/Test/Home.html)
 * User Testing Group 2:
 7. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
 8. [Rumana](https://rumanak.github.io/Midterm/intro.html)
