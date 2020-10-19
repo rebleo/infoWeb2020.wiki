@@ -6,7 +6,7 @@
 5. [Ryan](https://ryan1997123.github.io/infoWeb/midterm/home.html)
 6. Jacob
 7. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
-8. Rumana
+8. [Rumana](https://rumanak.github.io/Midterm/intro.html)
 
 #### Class 15 - Thursday October 22
 User Testing:
