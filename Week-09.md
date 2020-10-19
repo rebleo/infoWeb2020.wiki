@@ -11,8 +11,7 @@
 1. [Jacob](https://jacobnestle.github.io/Test/Home.html)
 2. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
 3. [Rumana](https://rumanak.github.io/Midterm/intro.html)
-
-10. Peta
+4. Peta
 
 #### Class 15 - Thursday October 22
 User Testing:
