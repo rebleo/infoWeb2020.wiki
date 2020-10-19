@@ -1,5 +1,5 @@
 #### Class 14 - Monday October 19
-Uster Testing Group 1:
+* User Testing Group 1:
 1. Anuska
 2. [Afrin](https://ayasmin1.github.io/mentalh.html)
 3. [Jazmin (not quite done yet but here is the skeleton)](https://jalifordham.github.io/jalifordham/midterm.html) also, please see my [Wireframe](https://jalifordham.github.io/jalifordham/midtermdraft.html) again
