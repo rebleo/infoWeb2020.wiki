@@ -8,9 +8,9 @@
 6. [Kathy](https://kathvsn.github.io/prototype/)
 
 ###### User Testing Group 2:
-7. [Jacob](https://jacobnestle.github.io/Test/Home.html)
-8. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
-9. [Rumana](https://rumanak.github.io/Midterm/intro.html)
+1. [Jacob](https://jacobnestle.github.io/Test/Home.html)
+2. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
+3. [Rumana](https://rumanak.github.io/Midterm/intro.html)
 
 10. Peta
 
