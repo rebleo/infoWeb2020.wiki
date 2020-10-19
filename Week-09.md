@@ -7,7 +7,7 @@
 6. Jacob
 7. [Abigail Meyer](https://abigailmeyer.github.io/midtermhomepage.html)
 8. [Rumana](https://rumanak.github.io/Midterm/intro.html)
-9. Kathy
+9. [Kathy](https://kathvsn.github.io/prototype/)
 
 #### Class 15 - Thursday October 22
 User Testing:
@@ -21,6 +21,5 @@ User Testing:
 8. David
 9. Michael
 10. Anita
-11. Kathy
 12. Sofia
 13. Muneeb
