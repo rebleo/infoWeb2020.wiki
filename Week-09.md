@@ -1,6 +1,6 @@
 #### Class 14 - Monday October 19
 1. Anuska
-2. Afrin[https://ayasmin1.github.io/mentalh.html]
+2. (Afrin)[https://ayasmin1.github.io/mentalh.html]
 3. Jazmin
 4. Tyra
 5. Ryan
