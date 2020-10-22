@@ -26,7 +26,7 @@ User Testing:
 8. David
 9. Michael
 10. Anita
-12. Sofia
+12. [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/) : Where's Waldo ?
 13. Muneeb
 
 #### Finished midterm projects are due posted to the wiki October 28 at 11:59pm
