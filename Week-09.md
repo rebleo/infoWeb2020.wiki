@@ -20,7 +20,7 @@ User Testing:
 2. Kelvin
 3. Gil
 4. Amanda
-5. Andrew
+5. [Andrew](https://agannon3.github.io/MidtermProject/)
 6. Will
 7. Peta
 8. David
