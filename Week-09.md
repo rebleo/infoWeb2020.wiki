@@ -1,11 +1,9 @@
 #### Class 14 - Monday October 19
 ###### User Testing Group 1
-1. Anuska
-2. [Afrin](https://ayasmin1.github.io/mentalh.html)
-3. [Jazmin (not quite done yet but here is the skeleton)](https://jalifordham.github.io/jalifordham/midterm.html) also, please see my [Wireframe](https://jalifordham.github.io/jalifordham/midtermdraft.html) again
-4. Tyra
-5. [Ryan](https://ryan1997123.github.io/infoWeb/midterm/home.html)
-6. [Kathy](https://kathvsn.github.io/prototype/)
+1. [Afrin](https://ayasmin1.github.io/mentalh.html)
+2. [Jazmin (not quite done yet but here is the skeleton)](https://jalifordham.github.io/jalifordham/midterm.html) also, please see my [Wireframe](https://jalifordham.github.io/jalifordham/midtermdraft.html) again
+3. [Ryan](https://ryan1997123.github.io/infoWeb/midterm/home.html)
+4. [Kathy](https://kathvsn.github.io/prototype/)
 
 ###### User Testing Group 2
 1. [Jacob](https://jacobnestle.github.io/Test/Home.html)
@@ -15,7 +13,7 @@
 ##### Don't forget to utilize your Slack channel to get feedback while outside of in-class user testing...
 
 #### Class 15 - Thursday October 22
-User Testing:
+###### User Testing Group 1
 1. [Wynne](https://wynnedieffenbach.github.io/ayearinreview)
 2. [Kelvin](https://kelvpfb.github.io/much-ado/much-ado.html)
 3. Gil
@@ -28,5 +26,8 @@ User Testing:
 10. Anita
 12. [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/) : Where's Waldo ?
 13. Muneeb
+14. Anuska
+15. Tyra
+
 
 #### Finished midterm projects are due posted to the wiki October 28 at 11:59pm
