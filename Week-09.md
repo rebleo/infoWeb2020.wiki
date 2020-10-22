@@ -21,6 +21,7 @@
 5. [Andrew](https://agannon3.github.io/MidtermProject/)
 6. [Will](https://willwitek.github.io/Midterm/)
 7. Peta
+###### User Testing Group 2
 8. [David](https://dbono1.github.io/midterm/site/home)
 9. Michael
 10. Anita
