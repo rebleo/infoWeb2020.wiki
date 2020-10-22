@@ -24,7 +24,7 @@
 ###### User Testing Group 2
 8. [David](https://dbono1.github.io/midterm/site/home)
 9. Michael
-10. Anita
+10. [Anita](https://anitadazzo.github.io/midterm/mainpage.html)
 12. [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/) : Where's Waldo ?
 13. Muneeb
 14. [Anuska](https://anuskaikra.github.io/midterm.html)
