@@ -17,7 +17,7 @@
 #### Class 15 - Thursday October 22
 User Testing:
 1. Wynne
-2. Kelvin
+2. [Kelvin](https://kelvpfb.github.io/much-ado/much-ado.html)
 3. Gil
 4. Amanda
 5. [Andrew](https://agannon3.github.io/MidtermProject/)
