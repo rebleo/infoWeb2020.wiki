@@ -20,15 +20,16 @@
 4. [Amanda](https://anmartin95.github.io/week08/findYourSign.html)
 5. [Andrew](https://agannon3.github.io/MidtermProject/)
 6. [Will](https://willwitek.github.io/Midterm/)
-7. Peta
+
 ###### User Testing Group 2
-8. [David](https://dbono1.github.io/midterm/site/home)
-9. Michael
-10. [Anita](https://anitadazzo.github.io/midterm/mainpage.html)
-12. [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/) : Where's Waldo ?
-13. Muneeb
-14. [Anuska](https://anuskaikra.github.io/midterm.html)
-15. Tyra
+1. [David](https://dbono1.github.io/midterm/site/home)
+2. Michael
+3. [Anita](https://anitadazzo.github.io/midterm/mainpage.html)
+4. [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/) : Where's Waldo ?
+5. Muneeb
+6. [Anuska](https://anuskaikra.github.io/midterm.html)
+7. Tyra
+8. Peta
 
 
 #### Finished midterm projects are due posted to the wiki October 28 at 11:59pm
