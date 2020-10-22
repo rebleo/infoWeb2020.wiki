@@ -21,7 +21,7 @@ User Testing:
 3. Gil
 4. Amanda
 5. [Andrew](https://agannon3.github.io/MidtermProject/)
-6. Will
+6. [Will](https://willwitek.github.io/Midterm/)
 7. Peta
 8. David
 9. Michael
