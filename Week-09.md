@@ -23,7 +23,7 @@ User Testing:
 5. [Andrew](https://agannon3.github.io/MidtermProject/)
 6. [Will](https://willwitek.github.io/Midterm/)
 7. Peta
-8. David
+8. [David](https://dbono1.github.io/midterm/site/home.html)
 9. Michael
 10. Anita
 12. [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/) : Where's Waldo ?
