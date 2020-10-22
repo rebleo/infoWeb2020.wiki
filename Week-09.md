@@ -27,7 +27,7 @@
 10. Anita
 12. [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/) : Where's Waldo ?
 13. Muneeb
-14. Anuska
+14. [Anuska](https://anuskaikra.github.io/midterm.html)
 15. Tyra
 
 
