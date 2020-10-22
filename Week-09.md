@@ -16,7 +16,7 @@
 ###### User Testing Group 1
 1. [Wynne](https://wynnedieffenbach.github.io/ayearinreview)
 2. [Kelvin](https://kelvpfb.github.io/much-ado/much-ado.html)
-3. Gil
+3. [Gil](https://gilroberts.github.io/midtermHome.html)
 4. Amanda
 5. [Andrew](https://agannon3.github.io/MidtermProject/)
 6. [Will](https://willwitek.github.io/Midterm/)
