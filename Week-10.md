@@ -7,3 +7,6 @@
 
 #### Class 17 - Thursday October 29
 Quick Midterm critique
+
+###### Midterm Sites: **(Due October 28 at 11:59pm)**
+* [Will](https://willwitek.github.io/Midterm/index.html)
