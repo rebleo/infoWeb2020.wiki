@@ -11,3 +11,4 @@ Quick Midterm critique
 ###### Midterm Sites: **(Due October 28 at 11:59pm)**
 * [Will](https://willwitek.github.io/Midterm/index.html)
 * [Kathy](https://kathvsn.github.io/midterm/)
+* [Rumana](https://rumanak.github.io/Midterm/intro.html)
