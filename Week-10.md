@@ -15,3 +15,4 @@ Quick Midterm critique
 * [afrin](https://ayasmin1.github.io/mentalh.html)
 * [WYNNE](https://wynnedieffenbach.github.io/ayearinreview.html) 
 * [Andrew](https://agannon3.github.io/finalmidtermproject/)
+* [Anita](https://anitadazzo.github.io/midterm/mainpage.html)
