@@ -13,3 +13,4 @@ Quick Midterm critique
 * [Kathy](https://kathvsn.github.io/midterm/)
 * [Rumana](https://rumanak.github.io/Midterm/intro.html)
 * [afrin](https://ayasmin1.github.io/mentalh.html)
+* [WYNNE](https://wynnedieffenbach.github.io/ayearinreview.html) 
