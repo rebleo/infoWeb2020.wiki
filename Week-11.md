@@ -1,5 +1,5 @@
 #### Class 18 - Monday November 2
-* Intro to JS 
+* Intro to Native JS 
 
 ###### 
 
