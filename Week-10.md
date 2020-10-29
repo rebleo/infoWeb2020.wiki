@@ -20,3 +20,4 @@ Quick Midterm critique
 * [Jazmin](https://jalifordham.github.io/jalifordham/midterm.html) 
 * Gil [Happy Halloween :)](https://gilroberts.github.io/midtermHome.html)
 * [Peta](https://petabainlardi.github.io/midterm.html)
+* [Michael] (https://mrodriguez200.github.io/index.html)
