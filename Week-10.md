@@ -17,4 +17,4 @@ Quick Midterm critique
 * [Andrew](https://agannon3.github.io/finalmidtermproject/)
 * [Anita](https://anitadazzo.github.io/midterm/mainpage.html)
 * [Abigail](https://abigailmeyer.github.io/midtermhomepage.html)
-* [Ryan] (https://ryan1997123.github.io/infoWeb/midterm/home.html)
+* [Ryan](https://ryan1997123.github.io/infoWeb/midterm/home.html)
