@@ -21,4 +21,4 @@ Quick Midterm critique
 * [Anuska](https://anuskaikra.github.io/midterm.html) my whole project got erased :(
 * Gil [Happy Halloween :)](https://gilroberts.github.io/midtermHome.html)
 * [Peta](https://petabainlardi.github.io/midterm.html)
-* [Michael] (https://mrodriguez200.github.io/index.html)
+* [Michael](https://mrodriguez200.github.io/index.html)
