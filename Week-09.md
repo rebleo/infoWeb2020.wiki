@@ -23,7 +23,7 @@
 
 ###### User Testing Group 2
 1. [David](https://dbono1.github.io/midterm/site/home)
-2. Michael
+2. [Michael](https://mrodriguez200.github.io/index.html
 3. [Anita](https://anitadazzo.github.io/midterm/mainpage.html)
 4. [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/) : Where's Waldo ?
 5. Muneeb
