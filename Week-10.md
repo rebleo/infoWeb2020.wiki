@@ -26,3 +26,4 @@ Quick Midterm critique
 * [Kelvin](https://kelvpfb.github.io/much-ado/much-ado.html)
 * [Jazmin](https://jalifordham.github.io/jalifordham/midterm.html) 
 * [Anuska](https://anuskaikra.github.io/midterm.html)
+* Gil [Happy Halloween :)](https://gilroberts.github.io/midtermHome.html)
