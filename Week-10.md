@@ -22,3 +22,4 @@ Quick Midterm critique
 * [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/index.html)
 * [David](https://dbono1.github.io/midterm/site/home)
 * [Muneeb](https://mbaig6.github.io/Midterm%20Web%20Dev/index.html)
+* [Amanda](https://anmartin95.github.io/week08/findYourSign.html)
