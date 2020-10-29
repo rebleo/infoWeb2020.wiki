@@ -18,6 +18,5 @@ Quick Midterm critique
 * [Amanda](https://anmartin95.github.io/week08/findYourSign.html)
 * [Kelvin](https://kelvpfb.github.io/much-ado/much-ado.html)
 * [Jazmin](https://jalifordham.github.io/jalifordham/midterm.html) 
-* [Anuska](https://anuskaikra.github.io/midterm.html) whole project got erased :(
 * Gil [Happy Halloween :)](https://gilroberts.github.io/midtermHome.html)
 * [Peta](https://petabainlardi.github.io/midterm.html)
