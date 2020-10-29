@@ -16,3 +16,4 @@ Quick Midterm critique
 * [WYNNE](https://wynnedieffenbach.github.io/ayearinreview.html) 
 * [Andrew](https://agannon3.github.io/finalmidtermproject/)
 * [Anita](https://anitadazzo.github.io/midterm/mainpage.html)
+* [Abigail](https://abigailmeyer.github.io/midtermhomepage.html)
