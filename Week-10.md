@@ -21,3 +21,4 @@ Quick Midterm critique
 * [Jacob](https://jacobnestle.github.io/Test/Home.html)
 * [Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/midterm/index.html)
 * [David](https://dbono1.github.io/midterm/site/home)
+* [Muneeb](https://mbaig6.github.io/Midterm%20Web%20Dev/index.html)
