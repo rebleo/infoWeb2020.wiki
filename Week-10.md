@@ -18,3 +18,4 @@ Quick Midterm critique
 * [Anita](https://anitadazzo.github.io/midterm/mainpage.html)
 * [Abigail](https://abigailmeyer.github.io/midtermhomepage.html)
 * [Ryan](https://ryan1997123.github.io/infoWeb/midterm/home.html)
+*[Jacob](https://jacobnestle.github.io/Test/Home.html)
