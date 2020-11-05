@@ -13,6 +13,6 @@
 
 ##### [Week 10 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week10)
 
-#### Button code:
+#### Pair program buttons:
 * 
 
