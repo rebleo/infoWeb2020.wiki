@@ -4,7 +4,7 @@
   * The DOM
   * Data Types
   * Getting DOM Elements + Event Listeners
-* Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159) 
+* Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159) - (this is a creative prompt! what will happen when we click your button!?)
 ###### 
 ##### Assignment for Thursday
 * Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de) 
@@ -13,6 +13,8 @@
 
 ##### [Week 10 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week10)
 
+##### Assignment for Monday
+With your partner(s) using native JS - program a button that changes some of the CSS of your page. Post a link to your project in advance of class on Monday. 
 #### Pair program buttons:
 * 
 
