@@ -1,6 +1,6 @@
 #### Class 20 - Monday November 9
 * Look at pair button code
- * More JS
+* More JS
   * authoring functions
   * Variable scope
   * Equality
