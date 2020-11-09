@@ -11,4 +11,4 @@
 
 #### Class 21 - Thursday November 12
 * Intro to JQuery
-* Pair programming project
+* Intro to jq pair programming project
