@@ -17,6 +17,6 @@
 With your partner(s) using native JS - program a button that changes some of the CSS of your page. Post a link to your project in advance of class on Monday. 
 #### Pair program buttons:
 * [Afrin, Abigail, & Peta](https://ayasmin1.github.io/buttons.html)
-* [Rumana and Jazmin](https://rumanak.github.io/JS/animate.html)
+* [Rumana and Jazmin](https://jalifordham.github.io/jalifordham/button.html)
 * [Kathy](https://kathvsn.github.io/wk11/button.html)
 
