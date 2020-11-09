@@ -21,5 +21,4 @@ With your partner(s) using native JS - program a button that changes some of the
 * [Kathy](https://kathvsn.github.io/wk11/button.html)
 * [Anuska](https://anuskaikra.github.io/button.html)
 * [Ryan](https://ryan1997123.github.io/infoWeb/week11code/button.html)
-* [Amanda and Anita](https://anmartin95.github.io/week11/)
 
