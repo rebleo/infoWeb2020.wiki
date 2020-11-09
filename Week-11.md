@@ -11,7 +11,7 @@
 * Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 * Begin working on your JS code. Research HTML element properties you want to manipulate.Come to class prepared to work on your button code with your partner. 
 
-##### [Week 11 resources](https://github.com/rebleo/infoWeb2020/tree/master/week11)
+##### [Week 10 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week10)
 
 ##### Assignment for Monday
 With your partner(s) using native JS - program a button that changes some of the CSS of your page. Post a link to your project in advance of class on Monday. 
@@ -24,3 +24,4 @@ With your partner(s) using native JS - program a button that changes some of the
 * [Wynne](https://wynnedieffenbach.github.io/DOM.html)
 * [Amanda & Anita](https://anmartin95.github.io/week11/)
 * David & Sofia: [Secret Garden](https://sofiabasil.github.io/sofiaBasil.git.io/button/)
+* Jacob's [button that doesn't work](https://jacobnestle.github.io/Button/Button.html)
