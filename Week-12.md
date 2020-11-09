@@ -6,7 +6,7 @@
   * Equality
   * null vs. undefined
 
-###### 
+###### [Week 12 resources + pair programming project prompt](https://github.com/rebleo/infoWeb2020/tree/master/week12)
 
 
 #### Class 21 - Thursday November 12
