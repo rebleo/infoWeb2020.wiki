@@ -1,5 +1,10 @@
 #### Class 20 - Monday November 9
 * Look at pair button code
+ * More JS
+  * authoring functions
+  * Variable scope
+  * Equality
+  * null vs. undefined
 
 ###### 
 
