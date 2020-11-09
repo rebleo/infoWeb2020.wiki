@@ -7,7 +7,7 @@
   * null vs. undefined
 
 ###### [Week 12 resources + pair programming project prompt](https://github.com/rebleo/infoWeb2020/tree/master/week12)
-
+##### Read - [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2004
 
 #### Class 21 - Thursday November 12
 * Intro to JQuery
