@@ -11,4 +11,5 @@
 
 #### Class 21 - Thursday November 12
 * Intro to js libraries - JQuery + p5.js
-* Intro to jq pair programming project
+* Intro to jq
+* pair programming project 
