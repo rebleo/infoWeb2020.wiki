@@ -10,6 +10,6 @@
 ##### Read - [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2004
 
 #### Class 21 - Thursday November 12
-* Intro to js libraries - JQuery + p5.js
+* Intro to js libraries - JQuery
 * Intro to jq
 * pair programming project 
