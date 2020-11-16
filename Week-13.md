@@ -18,4 +18,4 @@
 #### Class 23 - Thursday November 19
 * JQ pair programming studio
 
-###### HW for Monday - Finish you pair programming project + post a link by your peer names here: 
+###### HW for Monday - Finish you pair programming project + post a link by your peer names below:
