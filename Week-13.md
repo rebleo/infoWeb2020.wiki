@@ -16,3 +16,5 @@
 *[Amanda and Anita](https://docs.google.com/presentation/d/111-sK2TPib8bkJQSsPvja1ldR7-SCWMJ1cpEwC7WYXc/edit?usp=sharing)
 
 * [Kelvin and Will](https://docs.google.com/presentation/d/1PAlObjGC6LSrNbo8EWniWEmTNUuXODMe_CRgIFCGBXc/edit?usp=sharing)
+
+* [David & Sofia](https://github.com/sofiaBasil/sofiaBasil.git.io/blob/master/flappyYou/Flappy(You).pdf)
