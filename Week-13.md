@@ -21,4 +21,4 @@
 
 * [Abigail & Afrin](https://docs.google.com/presentation/d/1q5q45AAVo2uRi8FYu0_YrV6Jvutbxc6er5df2hUj2OU/edit?ts=5fadbc68#slide=id.ga9ed109837_0_144)
 
-*[Jacob and Andrew] (https://docs.google.com/presentation/d/1auVVg2XpxvIRLCHx0yClOT4-yWdveGPEZdrM6_IX0Vo/edit#slide=id.p)
+* [Rumana & Anuska](https://docs.google.com/presentation/d/12kz8Ar4-iqPzzW8prlq6dUQrdc8Koc4D7g8GM4R1Jf4/edit?usp=sharing)
