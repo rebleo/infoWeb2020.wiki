@@ -23,3 +23,4 @@
 * afrin & [abigail](https://abigailmeyer.github.io/madlibshomepage.html) [Madlibs](https://ayasmin1.github.io/homepage.html)
 * [peta](https://github.com/petabainlardi/petabainlardi.github.io/tree/master/jquery)
 * [Jacob and Andrew](https://jacobnestle.github.io/JQ/index.html)
+* [Kelvin and Will](https://kelvpfb.github.io/checkers/checkers.html)
