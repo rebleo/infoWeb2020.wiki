@@ -21,3 +21,4 @@
 ###### HW for Monday - Finish you pair programming project + post a link by your peer names below:
 * ryan + kathy [Budget Beater](https://kathvsn.github.io/budgetbeater/)
 * afrin & [abigail](https://abigailmeyer.github.io/madlibshomepage.html) [Madlibs](https://ayasmin1.github.io/homepage.html)
+* [peta](https://github.com/petabainlardi/petabainlardi.github.io/tree/master/jquery)
