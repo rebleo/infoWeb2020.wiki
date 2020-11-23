@@ -27,3 +27,4 @@
 * [Jazmin](https://jalifordham.github.io/jalifordham/javascript.html) - bare with me; not really where I want this to be yet... hoping to make some improvements. 
 * [David & Sofia](https://sofiabasil.github.io/sofiaBasil.git.io/flappyWars/index.html)
 * [Rumana & Anuska](https://rumanak.github.io/Quiz/main.html)
+* [Anita & Amanda](https://anmartin95.github.io/week13/)
