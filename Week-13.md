@@ -24,3 +24,4 @@
 * [peta](https://github.com/petabainlardi/petabainlardi.github.io/tree/master/jquery)
 * [Jacob and Andrew](https://jacobnestle.github.io/JQ/index.html)
 * [Kelvin and Will](https://kelvpfb.github.io/checkers/checkers.html)
+* [Jazmin](https://jalifordham.github.io/jalifordham/javascript.html) - bare with me; not really where I want this to be yet... hoping to make some improvements. 
