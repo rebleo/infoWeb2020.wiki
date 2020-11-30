@@ -10,3 +10,4 @@ Student work:
 * Jazmin [Pitch](https://jalifordham.github.io/jalifordham/finalpitch.html) and Site
 * Will - [Pitch](https://willwitek.github.io/FinalProject/Index.html)
 * [site](https://agannon3.github.io/Nietzsche1/)
+* Amanda - [pitch](https://anmartin95.github.io/week14/slidedeck/info.html) + [site](https://anmartin95.github.io/week14/)
