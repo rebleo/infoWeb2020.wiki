@@ -1,4 +1,4 @@
-[site](https://agannon3.github.io/Nietzsche1/)[Final Project Prompt](https://github.com/rebleo/infoWeb2020/blob/master/week14/final.pdf)
+[Final Project Prompt](https://github.com/rebleo/infoWeb2020/blob/master/week14/final.pdf)
 Student work:
 * REbecca - [My great pitch]() + myGreatSite
 * Abigail - [My pitch](https://abigailmeyer.github.io/WebProgrammingFinal.html) + [site](https://abigailmeyer.github.io/FinalMyResume.html)
@@ -9,3 +9,4 @@ Student work:
 * Wynne - [pitch and site](https://wynnedieffenbach.github.io/japan.html)
 * Jazmin [Pitch](https://jalifordham.github.io/jalifordham/finalpitch.html) and Site
 * Will - [Pitch](https://willwitek.github.io/FinalProject/Index.html)
+* [site](https://agannon3.github.io/Nietzsche1/)
