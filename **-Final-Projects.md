@@ -8,3 +8,4 @@ Student work:
 * Kathy - [pitch](https://kathvsn.github.io/final_pitch/) + [site](https://kathvsn.github.io/finalprototype/home.html)
 * Wynne - [pitch and site](https://wynnedieffenbach.github.io/japan.html)
 * Jazmin [Pitch](https://jalifordham.github.io/jalifordham/finalpitch.html) and Site
+* Will - [Pitch](https://willwitek.github.io/FinalProject/Index.html)
