@@ -15,5 +15,7 @@ Student work:
 * Sofia - [Pitch ](https://sofiabasil.github.io/sofiaBasil.git.io/theShop/idea.html)+ [Site](https://sofiabasil.github.io/sofiaBasil.git.io/theShop/home.html)
 * David [pitch](https://dbono1.github.io/final-idea/index.html) + [site](https://dbono1.github.io/italian-american-virtual-museum/)
 * Rumana [site](https://rumanak.github.io/Final/intro.html)
+
+
 *[Jacob](https://jacobnestle.github.io/Pitch/Slide1.html)
 *[Peta](https://petabainlardi.github.io/finalidea/crimeshows.html)
