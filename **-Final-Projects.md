@@ -16,3 +16,4 @@ Student work:
 * David [pitch](https://dbono1.github.io/final-idea/index.html) + [site](https://dbono1.github.io/italian-american-virtual-museum/)
 
 *[Jacob](https://jacobnestle.github.io/Pitch/Slide1.html)
+*[Peta](https://petabainlardi.github.io/finalidea/crimeshows.html)
