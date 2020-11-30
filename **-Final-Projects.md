@@ -11,3 +11,4 @@ Student work:
 * Will - [Pitch](https://willwitek.github.io/FinalProject/Index.html)
 * [site](https://agannon3.github.io/Nietzsche1/)
 * Amanda - [pitch](https://anmartin95.github.io/week14/slidedeck/info.html) + [site](https://anmartin95.github.io/week14/)
+*Anita - [pitch and site](https://anitadazzo.github.io/Week14/proposal.html)
