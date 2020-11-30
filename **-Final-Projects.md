@@ -4,3 +4,4 @@ Student work:
 * Abigail - [My pitch](https://abigailmeyer.github.io/WebProgrammingFinal.html) + [site](https://abigailmeyer.github.io/FinalMyResume.html)
 * Kelvin - [Pitch](https://kelvpfb.github.io/final/finalPitch.html) + [Site](https://kelvpfb.github.io/final/final.html)
 * Andrew - [My pitch](https://agannon3.github.io/slidedeck1/) +
+* Afrin - [Pitch](https://ayasmin1.github.io/finalprojprop.html) + [site](https://ayasmin1.github.io/final.html)
