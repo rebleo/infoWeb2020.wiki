@@ -5,3 +5,4 @@ Student work:
 * Kelvin - [Pitch](https://kelvpfb.github.io/final/finalPitch.html) + [Site](https://kelvpfb.github.io/final/final.html)
 * Andrew - [My pitch](https://agannon3.github.io/slidedeck1/) +
 * Afrin - [Pitch](https://ayasmin1.github.io/finalprojprop.html) + [site](https://ayasmin1.github.io/final.html)
+* Kathy - [pitch](https://kathvsn.github.io/final_pitch/) + [site](https://kathvsn.github.io/finalprototype/home.html)
