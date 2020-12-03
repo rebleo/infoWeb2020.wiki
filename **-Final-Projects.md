@@ -8,7 +8,7 @@ Student work:
 * Kathy - [pitch](https://kathvsn.github.io/final_pitch/) + [site](https://kathvsn.github.io/finalprototype/home.html)
 * Wynne - [pitch and site](https://wynnedieffenbach.github.io/japan.html)
 * Jazmin [Pitch](https://jalifordham.github.io/jalifordham/finalpitch.html) and Site
-* Will - [Pitch](https://willwitek.github.io/FinalProject/Index.html)
+* Will - [Site](https://willwitek.github.io/FinalProject/Index.html) [Pitch](https://willwitek.github.io/FinalProject/wireframe.html)
 * [site](https://agannon3.github.io/Nietzsche1/)
 * Amanda - [pitch](https://anmartin95.github.io/week14/slidedeck/info.html) + [site](https://anmartin95.github.io/week14/)
 * Anita - [pitch and site](https://anitadazzo.github.io/Week14/proposal.html)
