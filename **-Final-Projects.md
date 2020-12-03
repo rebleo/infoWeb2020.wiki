@@ -18,3 +18,4 @@ Student work:
 * [Jacob](https://jacobnestle.github.io/Pitch/Slide1.html)
 * [Peta](https://petabainlardi.github.io/finalidea/crimeshows.html)
 * [Ryan](https://ryan1997123.github.io/infoWeb/finalproject/wireframe.html)
+* [Anuska](https://anuskaikra.github.io/finalpitch.html)
