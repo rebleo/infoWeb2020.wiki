@@ -11,7 +11,7 @@ Student work:
 * [site](https://agannon3.github.io/Nietzsche1/)
 * Amanda - [pitch](https://anmartin95.github.io/week14/slidedeck/info.html) + [site](https://anmartin95.github.io/week14/)
 * Anita - [pitch and site](https://anitadazzo.github.io/Week14/proposal.html)
-* Sofia - [Pitch ](https://sofiabasil.github.io/sofiaBasil.git.io/weirdGuitars/pitch.pdf)+ [Site](https://sofiabasil.github.io/sofiaBasil.git.io/weirdGuitars/home.html)
+* Sofia - [Pitch](https://sofiabasil.github.io/sofiaBasil.git.io/weirdGuitars/pitch.pdf)+ [Site](https://sofiabasil.github.io/sofiaBasil.git.io/weirdGuitars/home.html)
 * David [pitch](https://dbono1.github.io/final-idea/index.html) + [site](https://dbono1.github.io/italian-american-virtual-museum/)
 * Rumana [site](https://rumanak.github.io/Final/intro.html)
 * [Jacob](https://jacobnestle.github.io/Pitch/Slide1.html)
