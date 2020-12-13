@@ -13,7 +13,7 @@ Student work:
 * Anita - [pitch](https://anitadazzo.github.io/Week14/proposal.html) and [site](https://anitadazzo.github.io/Week14/mainpage.html)
 * Sofia - [Pitch](https://sofiabasil.github.io/sofiaBasil.git.io/weirdGuitars/pitch.html) + [Site](https://sofiabasil.github.io/sofiaBasil.git.io/weirdGuitars/home.html)
 * David [pitch](https://dbono1.github.io/final-idea/index.html) + [site](https://dbono1.github.io/italian-american-virtual-museum/)
-* Rumana [site](https://rumanak.github.io/Final/intro.html)
+* Rumana [site](https://rumanak.github.io/Final/intro.html) + [pitch] (https://rumanak.github.io/Pitch/intro.html)
 * [Jacob](https://jacobnestle.github.io/Pitch/Slide1.html)
 * [Peta](https://petabainlardi.github.io/finalidea/crimeshows.html)
 * [Ryan](https://ryan1997123.github.io/infoWeb/finalproject/wireframe.html)
