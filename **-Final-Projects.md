@@ -16,5 +16,5 @@ Student work:
 * Rumana [site](https://rumanak.github.io/Final/intro.html) + [pitch](https://rumanak.github.io/Pitch/intro.html)
 * [Jacob](https://jacobnestle.github.io/Pitch/Slide1.html)
 * [Peta](https://petabainlardi.github.io/finalidea/crimeshows.html)
-* Ryan [Wireframe](https://ryan1997123.github.io/infoWeb/finalproject/wireframe.html). [Final Project] (https://ryan1997123.github.io/infoWeb/finalproject/homepage.html)
+* Ryan [Wireframe](https://ryan1997123.github.io/infoWeb/finalproject/wireframe.html) + [Final Project] (https://ryan1997123.github.io/infoWeb/finalproject/homepage.html)
 * [Anuska](https://anuskaikra.github.io/finalpitch.html)
