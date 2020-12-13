@@ -4,7 +4,7 @@ Student work:
 * Kelvin - [Pitch](https://kelvpfb.github.io/final/finalPitch.html) + [Site](https://kelvpfb.github.io/final/final.html) - Final Version
 * Andrew - [My pitch](https://agannon3.github.io/slidedeck1/) + [site](https://agannon3.github.io/Nietzsche1/)
 * Afrin - [Pitch](https://ayasmin1.github.io/finalprojprop.html) + [site](https://ayasmin1.github.io/final.html)
-* Kathy - [pitch](https://kathvsn.github.io/final_pitch/) + [final site](https://kathvsn.github.io/digitaldiary/)
+* Kathy - [pitch](https://kathvsn.github.io/final_pitch/) + [final site](https://kathvsn.github.io/digitaldiary/) [you can play around w/ it everything is saved locally]
 * Wynne - [pitch and site](https://wynnedieffenbach.github.io/japan.html)
 * Jazmin [Pitch](https://jalifordham.github.io/jalifordham/finalpitch.html) and Site
 * Will - [Site](https://willwitek.github.io/FinalProject/Index.html) [Pitch](https://willwitek.github.io/FinalProject/wireframe.html)
