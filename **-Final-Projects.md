@@ -19,3 +19,4 @@ Student work:
 * Ryan - [Wireframe](https://ryan1997123.github.io/infoWeb/finalproject/wireframe.html) + [Final Project](https://ryan1997123.github.io/infoWeb/finalproject/homepage.html)
 * [Anuska](https://anuskaikra.github.io/finalpitch.html)
 * [Wishing you all health, happiness and safety. Enjoy the holidays!](https://agannon3.github.io/finaltry/) - Andrew
+* Muneeb [Pitch](https://mbaig6.github.io/Final%20Wireframe/final.html) & [Final Project](https://mbaig6.github.io/Final/HarryPotterGameJS/aboutthecharacters.html)
