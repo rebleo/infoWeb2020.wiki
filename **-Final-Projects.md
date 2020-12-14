@@ -6,7 +6,7 @@ Student work:
 * Afrin - [Pitch](https://ayasmin1.github.io/finalprojprop.html) + [site](https://ayasmin1.github.io/final.html)
 * Kathy - [pitch](https://kathvsn.github.io/final_pitch/) + [final site](https://kathvsn.github.io/digitaldiary/) you can play around w/ it everything is saved locally
 * Wynne - [pitch and site](https://wynnedieffenbach.github.io/japan.html)
-* Jazmin [Pitch](https://jalifordham.github.io/jalifordham/finalpitch.html) and Site
+* Jazmin [Pitch](https://jalifordham.github.io/jalifordham/finalpitch.html) and [Site](https://jalifordham.github.io/jalifordham/final.html)
 * Will - [Site](https://willwitek.github.io/FinalProject/Index.html) [Pitch](https://willwitek.github.io/FinalProject/wireframe.html)
 * [site](https://agannon3.github.io/Nietzsche1/)
 * Amanda - [pitch](https://anmartin95.github.io/week14/slidedeck/info.html) + [site](https://anmartin95.github.io/week14/)
