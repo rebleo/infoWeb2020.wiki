@@ -1,6 +1,6 @@
 [Final Project Prompt](https://github.com/rebleo/infoWeb2020/blob/master/week14/final.pdf)
 Student work:
-* Abigail - [My pitch](https://abigailmeyer.github.io/WebProgrammingFinal.html) + [site](https://abigailmeyer.github.io/FinalMyResume.html)
+* Abigail - [My pitch](https://abigailmeyer.github.io/WebProgrammingFinal.html) + [finalsite](https://abigailmeyer.github.io/FinalMyResume.html)
 * Kelvin - [Pitch](https://kelvpfb.github.io/final/finalPitch.html) + [Site](https://kelvpfb.github.io/final/final.html) - Final Version
 * Andrew - [My pitch](https://agannon3.github.io/slidedeck1/) + [site](https://agannon3.github.io/Nietzsche1/)
 * Afrin - [Pitch](https://ayasmin1.github.io/finalprojprop.html) + [site](https://ayasmin1.github.io/final.html)
