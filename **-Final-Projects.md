@@ -17,6 +17,6 @@ Student work:
 * Jacob [Pitch](https://jacobnestle.github.io/Pitch/Slide1.html) and!!! [Site](https://jacobnestle.github.io/Final/index.html)
 * [Peta](https://petabainlardi.github.io/finalidea/crimeshows.html)
 * Ryan - [Wireframe](https://ryan1997123.github.io/infoWeb/finalproject/wireframe.html) + [Final Project](https://ryan1997123.github.io/infoWeb/finalproject/homepage.html)
-* [Anuska](https://anuskaikra.github.io/finalpitch.html)
+* Anuska [Pitch](https://anuskaikra.github.io/finalpitch.html) + [Site](https://anuskaikra.github.io/finalproj.html)
 * [Wishing you all health, happiness and safety. Enjoy the holidays!](https://agannon3.github.io/finaltry/) - Andrew
 * Muneeb [Pitch](https://mbaig6.github.io/Final%20Wireframe/final.html) & [Final Project](https://mbaig6.github.io/Final/HarryPotterGameJS/aboutthecharacters.html)
